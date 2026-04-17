@@ -1,0 +1,1073 @@
+{
+  "createdAt": "2026-04-17T14:46:24.340Z",
+  "sourceRepo": "/Users/Apple/repos/lanrenboy-dongybt-phishing-analysis",
+  "destination": "/Users/Apple/research/lanrenboy-dongybt-local-audit",
+  "note": "Offline audit bundle. Active web files were converted to .txt to prevent accidental execution.",
+  "files": [
+    {
+      "original": "dynamic-analysis-20260417/01-jul-home/dom.html",
+      "storedAs": "dynamic-analysis-20260417/01-jul-home/dom.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/01-jul-home/forms.json",
+      "storedAs": "dynamic-analysis-20260417/01-jul-home/forms.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/01-jul-home/frames.json",
+      "storedAs": "dynamic-analysis-20260417/01-jul-home/frames.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/01-jul-home/links.json",
+      "storedAs": "dynamic-analysis-20260417/01-jul-home/links.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/01-jul-home/network.json",
+      "storedAs": "dynamic-analysis-20260417/01-jul-home/network.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/01-jul-home/resources/001-https_jul.lanrenboy.com_.html",
+      "storedAs": "dynamic-analysis-20260417/01-jul-home/resources/001-https_jul.lanrenboy.com_.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/01-jul-home/resources/003-https_jul.lanrenboy.com_favicon.ico.html",
+      "storedAs": "dynamic-analysis-20260417/01-jul-home/resources/003-https_jul.lanrenboy.com_favicon.ico.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/01-jul-home/scripts.json",
+      "storedAs": "dynamic-analysis-20260417/01-jul-home/scripts.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/01-jul-home/summary.json",
+      "storedAs": "dynamic-analysis-20260417/01-jul-home/summary.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/02-rk-home/dom.html",
+      "storedAs": "dynamic-analysis-20260417/02-rk-home/dom.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/02-rk-home/forms.json",
+      "storedAs": "dynamic-analysis-20260417/02-rk-home/forms.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/02-rk-home/frames.json",
+      "storedAs": "dynamic-analysis-20260417/02-rk-home/frames.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/02-rk-home/links.json",
+      "storedAs": "dynamic-analysis-20260417/02-rk-home/links.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/02-rk-home/network.json",
+      "storedAs": "dynamic-analysis-20260417/02-rk-home/network.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/02-rk-home/resources/001-https_rk.dongybt.com_.html",
+      "storedAs": "dynamic-analysis-20260417/02-rk-home/resources/001-https_rk.dongybt.com_.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/02-rk-home/resources/002-https_rk.dongybt.com_app_cess_index.php_id_5.js",
+      "storedAs": "dynamic-analysis-20260417/02-rk-home/resources/002-https_rk.dongybt.com_app_cess_index.php_id_5.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/02-rk-home/resources/005-https_rk.dongybt.com_favicon.ico.html",
+      "storedAs": "dynamic-analysis-20260417/02-rk-home/resources/005-https_rk.dongybt.com_favicon.ico.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/02-rk-home/scripts.json",
+      "storedAs": "dynamic-analysis-20260417/02-rk-home/scripts.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/02-rk-home/summary.json",
+      "storedAs": "dynamic-analysis-20260417/02-rk-home/summary.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/03-rk-home-click/dom.html",
+      "storedAs": "dynamic-analysis-20260417/03-rk-home-click/dom.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/03-rk-home-click/forms.json",
+      "storedAs": "dynamic-analysis-20260417/03-rk-home-click/forms.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/03-rk-home-click/frames.json",
+      "storedAs": "dynamic-analysis-20260417/03-rk-home-click/frames.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/03-rk-home-click/links.json",
+      "storedAs": "dynamic-analysis-20260417/03-rk-home-click/links.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/03-rk-home-click/network.json",
+      "storedAs": "dynamic-analysis-20260417/03-rk-home-click/network.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/03-rk-home-click/resources/001-https_rk.dongybt.com_.html",
+      "storedAs": "dynamic-analysis-20260417/03-rk-home-click/resources/001-https_rk.dongybt.com_.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/03-rk-home-click/resources/002-https_rk.dongybt.com_app_cess_index.php_id_5.js",
+      "storedAs": "dynamic-analysis-20260417/03-rk-home-click/resources/002-https_rk.dongybt.com_app_cess_index.php_id_5.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/03-rk-home-click/scripts.json",
+      "storedAs": "dynamic-analysis-20260417/03-rk-home-click/scripts.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/03-rk-home-click/summary.json",
+      "storedAs": "dynamic-analysis-20260417/03-rk-home-click/summary.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/04-step-in/dom.html",
+      "storedAs": "dynamic-analysis-20260417/04-step-in/dom.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/04-step-in/forms.json",
+      "storedAs": "dynamic-analysis-20260417/04-step-in/forms.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/04-step-in/frames.json",
+      "storedAs": "dynamic-analysis-20260417/04-step-in/frames.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/04-step-in/links.json",
+      "storedAs": "dynamic-analysis-20260417/04-step-in/links.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/04-step-in/network.json",
+      "storedAs": "dynamic-analysis-20260417/04-step-in/network.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/04-step-in/resources/001-https_rk.dongybt.com_step_in_.html",
+      "storedAs": "dynamic-analysis-20260417/04-step-in/resources/001-https_rk.dongybt.com_step_in_.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/04-step-in/resources/003-https_rk.dongybt.com_step_in_images_jquery.min.js.js",
+      "storedAs": "dynamic-analysis-20260417/04-step-in/resources/003-https_rk.dongybt.com_step_in_images_jquery.min.js.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/04-step-in/resources/004-https_rk.dongybt.com_app_data.js.js",
+      "storedAs": "dynamic-analysis-20260417/04-step-in/resources/004-https_rk.dongybt.com_app_data.js.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/04-step-in/resources/008-https_rk.dongybt.com_app_cess_index.php_id_5.js",
+      "storedAs": "dynamic-analysis-20260417/04-step-in/resources/008-https_rk.dongybt.com_app_cess_index.php_id_5.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/04-step-in/resources/009-https_rk.dongybt.com_app_data.php_sv_js_0.9527800201859373.html",
+      "storedAs": "dynamic-analysis-20260417/04-step-in/resources/009-https_rk.dongybt.com_app_data.php_sv_js_0.9527800201859373.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/04-step-in/scripts.json",
+      "storedAs": "dynamic-analysis-20260417/04-step-in/scripts.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/04-step-in/summary.json",
+      "storedAs": "dynamic-analysis-20260417/04-step-in/summary.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/05-step-in-submit/dom.html",
+      "storedAs": "dynamic-analysis-20260417/05-step-in-submit/dom.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/05-step-in-submit/forms.json",
+      "storedAs": "dynamic-analysis-20260417/05-step-in-submit/forms.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/05-step-in-submit/frames.json",
+      "storedAs": "dynamic-analysis-20260417/05-step-in-submit/frames.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/05-step-in-submit/links.json",
+      "storedAs": "dynamic-analysis-20260417/05-step-in-submit/links.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/05-step-in-submit/network.json",
+      "storedAs": "dynamic-analysis-20260417/05-step-in-submit/network.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/05-step-in-submit/resources/015-https_rk.dongybt.com_step_code_.html",
+      "storedAs": "dynamic-analysis-20260417/05-step-in-submit/resources/015-https_rk.dongybt.com_step_code_.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/05-step-in-submit/resources/016-https_rk.dongybt.com_images_jquery.min.js.js",
+      "storedAs": "dynamic-analysis-20260417/05-step-in-submit/resources/016-https_rk.dongybt.com_images_jquery.min.js.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/05-step-in-submit/resources/017-https_rk.dongybt.com_app_data.js.js",
+      "storedAs": "dynamic-analysis-20260417/05-step-in-submit/resources/017-https_rk.dongybt.com_app_data.js.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/05-step-in-submit/resources/023-https_rk.dongybt.com_app_data.php_sv_js_0.4158178776112966.html",
+      "storedAs": "dynamic-analysis-20260417/05-step-in-submit/resources/023-https_rk.dongybt.com_app_data.php_sv_js_0.4158178776112966.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/05-step-in-submit/resources/024-https_rk.dongybt.com_app_cess_index.php_id_5.js",
+      "storedAs": "dynamic-analysis-20260417/05-step-in-submit/resources/024-https_rk.dongybt.com_app_cess_index.php_id_5.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/05-step-in-submit/scripts.json",
+      "storedAs": "dynamic-analysis-20260417/05-step-in-submit/scripts.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/05-step-in-submit/summary.json",
+      "storedAs": "dynamic-analysis-20260417/05-step-in-submit/summary.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/06-step-code/dom.html",
+      "storedAs": "dynamic-analysis-20260417/06-step-code/dom.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/06-step-code/forms.json",
+      "storedAs": "dynamic-analysis-20260417/06-step-code/forms.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/06-step-code/frames.json",
+      "storedAs": "dynamic-analysis-20260417/06-step-code/frames.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/06-step-code/links.json",
+      "storedAs": "dynamic-analysis-20260417/06-step-code/links.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/06-step-code/network.json",
+      "storedAs": "dynamic-analysis-20260417/06-step-code/network.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/06-step-code/resources/001-https_rk.dongybt.com_step_code_.html",
+      "storedAs": "dynamic-analysis-20260417/06-step-code/resources/001-https_rk.dongybt.com_step_code_.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/06-step-code/resources/002-https_rk.dongybt.com_images_jquery.min.js.js",
+      "storedAs": "dynamic-analysis-20260417/06-step-code/resources/002-https_rk.dongybt.com_images_jquery.min.js.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/06-step-code/resources/003-https_rk.dongybt.com_app_data.js.js",
+      "storedAs": "dynamic-analysis-20260417/06-step-code/resources/003-https_rk.dongybt.com_app_data.js.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/06-step-code/resources/009-https_rk.dongybt.com_app_data.php_sv_js_0.0364675499225644.html",
+      "storedAs": "dynamic-analysis-20260417/06-step-code/resources/009-https_rk.dongybt.com_app_data.php_sv_js_0.0364675499225644.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/06-step-code/resources/010-https_rk.dongybt.com_app_cess_index.php_id_5.js",
+      "storedAs": "dynamic-analysis-20260417/06-step-code/resources/010-https_rk.dongybt.com_app_cess_index.php_id_5.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/06-step-code/resources/012-https_rk.dongybt.com_app_data.php.html",
+      "storedAs": "dynamic-analysis-20260417/06-step-code/resources/012-https_rk.dongybt.com_app_data.php.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/06-step-code/scripts.json",
+      "storedAs": "dynamic-analysis-20260417/06-step-code/scripts.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/06-step-code/summary.json",
+      "storedAs": "dynamic-analysis-20260417/06-step-code/summary.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/07-step-code-submit/dom.html",
+      "storedAs": "dynamic-analysis-20260417/07-step-code-submit/dom.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/07-step-code-submit/forms.json",
+      "storedAs": "dynamic-analysis-20260417/07-step-code-submit/forms.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/07-step-code-submit/frames.json",
+      "storedAs": "dynamic-analysis-20260417/07-step-code-submit/frames.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/07-step-code-submit/links.json",
+      "storedAs": "dynamic-analysis-20260417/07-step-code-submit/links.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/07-step-code-submit/network.json",
+      "storedAs": "dynamic-analysis-20260417/07-step-code-submit/network.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/07-step-code-submit/resources/013-https_rk.dongybt.com_step_load_.html",
+      "storedAs": "dynamic-analysis-20260417/07-step-code-submit/resources/013-https_rk.dongybt.com_step_load_.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/07-step-code-submit/resources/016-https_rk.dongybt.com_images_jquery.min.js.js",
+      "storedAs": "dynamic-analysis-20260417/07-step-code-submit/resources/016-https_rk.dongybt.com_images_jquery.min.js.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/07-step-code-submit/resources/017-https_rk.dongybt.com_app_data.js.js",
+      "storedAs": "dynamic-analysis-20260417/07-step-code-submit/resources/017-https_rk.dongybt.com_app_data.js.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/07-step-code-submit/resources/019-https_rk.dongybt.com_app_data.php_sv_js_0.6663350372372367.html",
+      "storedAs": "dynamic-analysis-20260417/07-step-code-submit/resources/019-https_rk.dongybt.com_app_data.php_sv_js_0.6663350372372367.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/07-step-code-submit/resources/020-https_rk.dongybt.com_app_cess_index.php_id_5.js",
+      "storedAs": "dynamic-analysis-20260417/07-step-code-submit/resources/020-https_rk.dongybt.com_app_cess_index.php_id_5.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/07-step-code-submit/scripts.json",
+      "storedAs": "dynamic-analysis-20260417/07-step-code-submit/scripts.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/07-step-code-submit/summary.json",
+      "storedAs": "dynamic-analysis-20260417/07-step-code-submit/summary.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/08-step-phone/dom.html",
+      "storedAs": "dynamic-analysis-20260417/08-step-phone/dom.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/08-step-phone/forms.json",
+      "storedAs": "dynamic-analysis-20260417/08-step-phone/forms.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/08-step-phone/frames.json",
+      "storedAs": "dynamic-analysis-20260417/08-step-phone/frames.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/08-step-phone/links.json",
+      "storedAs": "dynamic-analysis-20260417/08-step-phone/links.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/08-step-phone/network.json",
+      "storedAs": "dynamic-analysis-20260417/08-step-phone/network.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/08-step-phone/resources/001-https_rk.dongybt.com_step_phone_.html",
+      "storedAs": "dynamic-analysis-20260417/08-step-phone/resources/001-https_rk.dongybt.com_step_phone_.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/08-step-phone/resources/003-https_rk.dongybt.com_step_phone_images_jquery.min.js.js",
+      "storedAs": "dynamic-analysis-20260417/08-step-phone/resources/003-https_rk.dongybt.com_step_phone_images_jquery.min.js.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/08-step-phone/resources/004-https_rk.dongybt.com_app_data.js.js",
+      "storedAs": "dynamic-analysis-20260417/08-step-phone/resources/004-https_rk.dongybt.com_app_data.js.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/08-step-phone/resources/008-https_rk.dongybt.com_app_data.php_sv_js_0.6642261615248292.html",
+      "storedAs": "dynamic-analysis-20260417/08-step-phone/resources/008-https_rk.dongybt.com_app_data.php_sv_js_0.6642261615248292.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/08-step-phone/resources/009-https_rk.dongybt.com_app_cess_index.php_id_5.js",
+      "storedAs": "dynamic-analysis-20260417/08-step-phone/resources/009-https_rk.dongybt.com_app_cess_index.php_id_5.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/08-step-phone/resources/011-https_rk.dongybt.com_app_data.php.html",
+      "storedAs": "dynamic-analysis-20260417/08-step-phone/resources/011-https_rk.dongybt.com_app_data.php.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/08-step-phone/scripts.json",
+      "storedAs": "dynamic-analysis-20260417/08-step-phone/scripts.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/08-step-phone/summary.json",
+      "storedAs": "dynamic-analysis-20260417/08-step-phone/summary.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/09-step-phone-submit/dom.html",
+      "storedAs": "dynamic-analysis-20260417/09-step-phone-submit/dom.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/09-step-phone-submit/forms.json",
+      "storedAs": "dynamic-analysis-20260417/09-step-phone-submit/forms.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/09-step-phone-submit/frames.json",
+      "storedAs": "dynamic-analysis-20260417/09-step-phone-submit/frames.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/09-step-phone-submit/links.json",
+      "storedAs": "dynamic-analysis-20260417/09-step-phone-submit/links.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/09-step-phone-submit/network.json",
+      "storedAs": "dynamic-analysis-20260417/09-step-phone-submit/network.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/09-step-phone-submit/resources/012-https_rk.dongybt.com_step_code_.html",
+      "storedAs": "dynamic-analysis-20260417/09-step-phone-submit/resources/012-https_rk.dongybt.com_step_code_.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/09-step-phone-submit/resources/013-https_rk.dongybt.com_images_jquery.min.js.js",
+      "storedAs": "dynamic-analysis-20260417/09-step-phone-submit/resources/013-https_rk.dongybt.com_images_jquery.min.js.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/09-step-phone-submit/resources/014-https_rk.dongybt.com_app_data.js.js",
+      "storedAs": "dynamic-analysis-20260417/09-step-phone-submit/resources/014-https_rk.dongybt.com_app_data.js.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/09-step-phone-submit/resources/020-https_rk.dongybt.com_app_data.php_sv_js_0.9213184651724937.html",
+      "storedAs": "dynamic-analysis-20260417/09-step-phone-submit/resources/020-https_rk.dongybt.com_app_data.php_sv_js_0.9213184651724937.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/09-step-phone-submit/resources/021-https_rk.dongybt.com_app_cess_index.php_id_5.js",
+      "storedAs": "dynamic-analysis-20260417/09-step-phone-submit/resources/021-https_rk.dongybt.com_app_cess_index.php_id_5.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/09-step-phone-submit/scripts.json",
+      "storedAs": "dynamic-analysis-20260417/09-step-phone-submit/scripts.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/09-step-phone-submit/summary.json",
+      "storedAs": "dynamic-analysis-20260417/09-step-phone-submit/summary.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/10-step-msg/dom.html",
+      "storedAs": "dynamic-analysis-20260417/10-step-msg/dom.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/10-step-msg/forms.json",
+      "storedAs": "dynamic-analysis-20260417/10-step-msg/forms.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/10-step-msg/frames.json",
+      "storedAs": "dynamic-analysis-20260417/10-step-msg/frames.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/10-step-msg/links.json",
+      "storedAs": "dynamic-analysis-20260417/10-step-msg/links.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/10-step-msg/network.json",
+      "storedAs": "dynamic-analysis-20260417/10-step-msg/network.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/10-step-msg/resources/001-https_rk.dongybt.com_step_msg_.html",
+      "storedAs": "dynamic-analysis-20260417/10-step-msg/resources/001-https_rk.dongybt.com_step_msg_.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/10-step-msg/resources/004-https_rk.dongybt.com_step_msg_jquery-1.6.min.js.js",
+      "storedAs": "dynamic-analysis-20260417/10-step-msg/resources/004-https_rk.dongybt.com_step_msg_jquery-1.6.min.js.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/10-step-msg/resources/006-https_rk.dongybt.com_app_data.js.js",
+      "storedAs": "dynamic-analysis-20260417/10-step-msg/resources/006-https_rk.dongybt.com_app_data.js.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/10-step-msg/resources/007-https_rk.dongybt.com_images_key2.js.js",
+      "storedAs": "dynamic-analysis-20260417/10-step-msg/resources/007-https_rk.dongybt.com_images_key2.js.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/10-step-msg/resources/008-https_rk.dongybt.com_app_data.php_sv_js_0.5116683467437937.html",
+      "storedAs": "dynamic-analysis-20260417/10-step-msg/resources/008-https_rk.dongybt.com_app_data.php_sv_js_0.5116683467437937.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/10-step-msg/resources/009-https_rk.dongybt.com_app_cess_index.php_id_5.js",
+      "storedAs": "dynamic-analysis-20260417/10-step-msg/resources/009-https_rk.dongybt.com_app_cess_index.php_id_5.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/10-step-msg/resources/011-https_rk.dongybt.com_app_data.php.html",
+      "storedAs": "dynamic-analysis-20260417/10-step-msg/resources/011-https_rk.dongybt.com_app_data.php.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/10-step-msg/scripts.json",
+      "storedAs": "dynamic-analysis-20260417/10-step-msg/scripts.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/10-step-msg/summary.json",
+      "storedAs": "dynamic-analysis-20260417/10-step-msg/summary.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/11-step-msg-submit/dom.html",
+      "storedAs": "dynamic-analysis-20260417/11-step-msg-submit/dom.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/11-step-msg-submit/forms.json",
+      "storedAs": "dynamic-analysis-20260417/11-step-msg-submit/forms.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/11-step-msg-submit/frames.json",
+      "storedAs": "dynamic-analysis-20260417/11-step-msg-submit/frames.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/11-step-msg-submit/links.json",
+      "storedAs": "dynamic-analysis-20260417/11-step-msg-submit/links.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/11-step-msg-submit/network.json",
+      "storedAs": "dynamic-analysis-20260417/11-step-msg-submit/network.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/11-step-msg-submit/resources/012-https_rk.dongybt.com_step_load_.html",
+      "storedAs": "dynamic-analysis-20260417/11-step-msg-submit/resources/012-https_rk.dongybt.com_step_load_.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/11-step-msg-submit/resources/015-https_rk.dongybt.com_images_jquery.min.js.js",
+      "storedAs": "dynamic-analysis-20260417/11-step-msg-submit/resources/015-https_rk.dongybt.com_images_jquery.min.js.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/11-step-msg-submit/resources/016-https_rk.dongybt.com_app_data.js.js",
+      "storedAs": "dynamic-analysis-20260417/11-step-msg-submit/resources/016-https_rk.dongybt.com_app_data.js.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/11-step-msg-submit/resources/018-https_rk.dongybt.com_app_data.php_sv_js_0.10915122152375467.html",
+      "storedAs": "dynamic-analysis-20260417/11-step-msg-submit/resources/018-https_rk.dongybt.com_app_data.php_sv_js_0.10915122152375467.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/11-step-msg-submit/resources/019-https_rk.dongybt.com_app_cess_index.php_id_5.js",
+      "storedAs": "dynamic-analysis-20260417/11-step-msg-submit/resources/019-https_rk.dongybt.com_app_cess_index.php_id_5.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/11-step-msg-submit/scripts.json",
+      "storedAs": "dynamic-analysis-20260417/11-step-msg-submit/scripts.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/11-step-msg-submit/summary.json",
+      "storedAs": "dynamic-analysis-20260417/11-step-msg-submit/summary.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/12-step-load/dom.html",
+      "storedAs": "dynamic-analysis-20260417/12-step-load/dom.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/12-step-load/forms.json",
+      "storedAs": "dynamic-analysis-20260417/12-step-load/forms.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/12-step-load/frames.json",
+      "storedAs": "dynamic-analysis-20260417/12-step-load/frames.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/12-step-load/links.json",
+      "storedAs": "dynamic-analysis-20260417/12-step-load/links.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/12-step-load/network.json",
+      "storedAs": "dynamic-analysis-20260417/12-step-load/network.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/12-step-load/resources/001-https_rk.dongybt.com_step_load_.html",
+      "storedAs": "dynamic-analysis-20260417/12-step-load/resources/001-https_rk.dongybt.com_step_load_.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/12-step-load/resources/004-https_rk.dongybt.com_images_jquery.min.js.js",
+      "storedAs": "dynamic-analysis-20260417/12-step-load/resources/004-https_rk.dongybt.com_images_jquery.min.js.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/12-step-load/resources/005-https_rk.dongybt.com_app_data.js.js",
+      "storedAs": "dynamic-analysis-20260417/12-step-load/resources/005-https_rk.dongybt.com_app_data.js.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/12-step-load/resources/007-https_rk.dongybt.com_app_data.php_sv_js_0.17672206722687878.html",
+      "storedAs": "dynamic-analysis-20260417/12-step-load/resources/007-https_rk.dongybt.com_app_data.php_sv_js_0.17672206722687878.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/12-step-load/resources/008-https_rk.dongybt.com_app_cess_index.php_id_5.js",
+      "storedAs": "dynamic-analysis-20260417/12-step-load/resources/008-https_rk.dongybt.com_app_cess_index.php_id_5.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/12-step-load/resources/010-https_rk.dongybt.com_app_data.php.html",
+      "storedAs": "dynamic-analysis-20260417/12-step-load/resources/010-https_rk.dongybt.com_app_data.php.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/12-step-load/scripts.json",
+      "storedAs": "dynamic-analysis-20260417/12-step-load/scripts.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/12-step-load/summary.json",
+      "storedAs": "dynamic-analysis-20260417/12-step-load/summary.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/13-step-ok/dom.html",
+      "storedAs": "dynamic-analysis-20260417/13-step-ok/dom.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/13-step-ok/forms.json",
+      "storedAs": "dynamic-analysis-20260417/13-step-ok/forms.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/13-step-ok/frames.json",
+      "storedAs": "dynamic-analysis-20260417/13-step-ok/frames.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/13-step-ok/links.json",
+      "storedAs": "dynamic-analysis-20260417/13-step-ok/links.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/13-step-ok/network.json",
+      "storedAs": "dynamic-analysis-20260417/13-step-ok/network.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/13-step-ok/resources/001-https_rk.dongybt.com_step_ok_.html",
+      "storedAs": "dynamic-analysis-20260417/13-step-ok/resources/001-https_rk.dongybt.com_step_ok_.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/13-step-ok/resources/003-https_rk.dongybt.com_images_jquery.min.js.js",
+      "storedAs": "dynamic-analysis-20260417/13-step-ok/resources/003-https_rk.dongybt.com_images_jquery.min.js.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/13-step-ok/resources/004-https_rk.dongybt.com_app_data.js.js",
+      "storedAs": "dynamic-analysis-20260417/13-step-ok/resources/004-https_rk.dongybt.com_app_data.js.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/13-step-ok/resources/007-https_rk.dongybt.com_app_cess_index.php_id_5.js",
+      "storedAs": "dynamic-analysis-20260417/13-step-ok/resources/007-https_rk.dongybt.com_app_cess_index.php_id_5.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/13-step-ok/resources/008-https_rk.dongybt.com_app_data.php_sv_js_0.6786430752489.html",
+      "storedAs": "dynamic-analysis-20260417/13-step-ok/resources/008-https_rk.dongybt.com_app_data.php_sv_js_0.6786430752489.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/13-step-ok/resources/012-https_rk.dongybt.com_app_data.php.html",
+      "storedAs": "dynamic-analysis-20260417/13-step-ok/resources/012-https_rk.dongybt.com_app_data.php.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/13-step-ok/scripts.json",
+      "storedAs": "dynamic-analysis-20260417/13-step-ok/scripts.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/13-step-ok/summary.json",
+      "storedAs": "dynamic-analysis-20260417/13-step-ok/summary.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/14-step-ok-jump/resources/012-https_docs.qq.com_.html",
+      "storedAs": "dynamic-analysis-20260417/14-step-ok-jump/resources/012-https_docs.qq.com_.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/15-step-err/dom.html",
+      "storedAs": "dynamic-analysis-20260417/15-step-err/dom.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/15-step-err/forms.json",
+      "storedAs": "dynamic-analysis-20260417/15-step-err/forms.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/15-step-err/frames.json",
+      "storedAs": "dynamic-analysis-20260417/15-step-err/frames.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/15-step-err/links.json",
+      "storedAs": "dynamic-analysis-20260417/15-step-err/links.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/15-step-err/network.json",
+      "storedAs": "dynamic-analysis-20260417/15-step-err/network.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/15-step-err/resources/001-https_rk.dongybt.com_step_err_.html",
+      "storedAs": "dynamic-analysis-20260417/15-step-err/resources/001-https_rk.dongybt.com_step_err_.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/15-step-err/resources/003-https_rk.dongybt.com_images_jquery.min.js.js",
+      "storedAs": "dynamic-analysis-20260417/15-step-err/resources/003-https_rk.dongybt.com_images_jquery.min.js.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/15-step-err/resources/004-https_rk.dongybt.com_app_data.js.js",
+      "storedAs": "dynamic-analysis-20260417/15-step-err/resources/004-https_rk.dongybt.com_app_data.js.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/15-step-err/resources/005-https_rk.dongybt.com_app_data.php_sv_js_0.7776058924377903.html",
+      "storedAs": "dynamic-analysis-20260417/15-step-err/resources/005-https_rk.dongybt.com_app_data.php_sv_js_0.7776058924377903.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/15-step-err/resources/006-https_rk.dongybt.com_app_cess_index.php_id_5.js",
+      "storedAs": "dynamic-analysis-20260417/15-step-err/resources/006-https_rk.dongybt.com_app_cess_index.php_id_5.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/15-step-err/resources/009-https_rk.dongybt.com_app_data.php.html",
+      "storedAs": "dynamic-analysis-20260417/15-step-err/resources/009-https_rk.dongybt.com_app_data.php.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/15-step-err/scripts.json",
+      "storedAs": "dynamic-analysis-20260417/15-step-err/scripts.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/15-step-err/summary.json",
+      "storedAs": "dynamic-analysis-20260417/15-step-err/summary.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/16-step-in-fail/dom.html",
+      "storedAs": "dynamic-analysis-20260417/16-step-in-fail/dom.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/16-step-in-fail/forms.json",
+      "storedAs": "dynamic-analysis-20260417/16-step-in-fail/forms.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/16-step-in-fail/frames.json",
+      "storedAs": "dynamic-analysis-20260417/16-step-in-fail/frames.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/16-step-in-fail/links.json",
+      "storedAs": "dynamic-analysis-20260417/16-step-in-fail/links.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/16-step-in-fail/network.json",
+      "storedAs": "dynamic-analysis-20260417/16-step-in-fail/network.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/16-step-in-fail/resources/001-https_rk.dongybt.com_step_in_fail_.html",
+      "storedAs": "dynamic-analysis-20260417/16-step-in-fail/resources/001-https_rk.dongybt.com_step_in_fail_.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/16-step-in-fail/resources/003-https_rk.dongybt.com_images_jquery.min.js.js",
+      "storedAs": "dynamic-analysis-20260417/16-step-in-fail/resources/003-https_rk.dongybt.com_images_jquery.min.js.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/16-step-in-fail/resources/004-https_rk.dongybt.com_app_data.js.js",
+      "storedAs": "dynamic-analysis-20260417/16-step-in-fail/resources/004-https_rk.dongybt.com_app_data.js.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/16-step-in-fail/resources/005-https_rk.dongybt.com_app_data.php_sv_js_0.12450475126476412.html",
+      "storedAs": "dynamic-analysis-20260417/16-step-in-fail/resources/005-https_rk.dongybt.com_app_data.php_sv_js_0.12450475126476412.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/16-step-in-fail/resources/006-https_rk.dongybt.com_app_cess_index.php_id_5.js",
+      "storedAs": "dynamic-analysis-20260417/16-step-in-fail/resources/006-https_rk.dongybt.com_app_cess_index.php_id_5.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/16-step-in-fail/resources/009-https_rk.dongybt.com_app_data.php.html",
+      "storedAs": "dynamic-analysis-20260417/16-step-in-fail/resources/009-https_rk.dongybt.com_app_data.php.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/16-step-in-fail/scripts.json",
+      "storedAs": "dynamic-analysis-20260417/16-step-in-fail/scripts.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/16-step-in-fail/summary.json",
+      "storedAs": "dynamic-analysis-20260417/16-step-in-fail/summary.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/17-step-code-fail/dom.html",
+      "storedAs": "dynamic-analysis-20260417/17-step-code-fail/dom.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/17-step-code-fail/forms.json",
+      "storedAs": "dynamic-analysis-20260417/17-step-code-fail/forms.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/17-step-code-fail/frames.json",
+      "storedAs": "dynamic-analysis-20260417/17-step-code-fail/frames.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/17-step-code-fail/links.json",
+      "storedAs": "dynamic-analysis-20260417/17-step-code-fail/links.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/17-step-code-fail/network.json",
+      "storedAs": "dynamic-analysis-20260417/17-step-code-fail/network.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/17-step-code-fail/resources/001-https_rk.dongybt.com_step_code_fail_.html",
+      "storedAs": "dynamic-analysis-20260417/17-step-code-fail/resources/001-https_rk.dongybt.com_step_code_fail_.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/17-step-code-fail/resources/003-https_rk.dongybt.com_images_jquery.min.js.js",
+      "storedAs": "dynamic-analysis-20260417/17-step-code-fail/resources/003-https_rk.dongybt.com_images_jquery.min.js.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/17-step-code-fail/resources/004-https_rk.dongybt.com_app_data.js.js",
+      "storedAs": "dynamic-analysis-20260417/17-step-code-fail/resources/004-https_rk.dongybt.com_app_data.js.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/17-step-code-fail/resources/005-https_rk.dongybt.com_app_data.php_sv_js_0.11379894467292129.html",
+      "storedAs": "dynamic-analysis-20260417/17-step-code-fail/resources/005-https_rk.dongybt.com_app_data.php_sv_js_0.11379894467292129.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/17-step-code-fail/resources/006-https_rk.dongybt.com_app_cess_index.php_id_5.js",
+      "storedAs": "dynamic-analysis-20260417/17-step-code-fail/resources/006-https_rk.dongybt.com_app_cess_index.php_id_5.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/17-step-code-fail/resources/009-https_rk.dongybt.com_app_data.php.html",
+      "storedAs": "dynamic-analysis-20260417/17-step-code-fail/resources/009-https_rk.dongybt.com_app_data.php.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/17-step-code-fail/scripts.json",
+      "storedAs": "dynamic-analysis-20260417/17-step-code-fail/scripts.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/17-step-code-fail/summary.json",
+      "storedAs": "dynamic-analysis-20260417/17-step-code-fail/summary.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/18-app-data-config/dom.html",
+      "storedAs": "dynamic-analysis-20260417/18-app-data-config/dom.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/18-app-data-config/forms.json",
+      "storedAs": "dynamic-analysis-20260417/18-app-data-config/forms.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/18-app-data-config/frames.json",
+      "storedAs": "dynamic-analysis-20260417/18-app-data-config/frames.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/18-app-data-config/links.json",
+      "storedAs": "dynamic-analysis-20260417/18-app-data-config/links.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/18-app-data-config/network.json",
+      "storedAs": "dynamic-analysis-20260417/18-app-data-config/network.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/18-app-data-config/resources/001-https_rk.dongybt.com_app_data.php_sv_js.html",
+      "storedAs": "dynamic-analysis-20260417/18-app-data-config/resources/001-https_rk.dongybt.com_app_data.php_sv_js.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/18-app-data-config/scripts.json",
+      "storedAs": "dynamic-analysis-20260417/18-app-data-config/scripts.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/18-app-data-config/summary.json",
+      "storedAs": "dynamic-analysis-20260417/18-app-data-config/summary.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/19-app-cess-js/dom.html",
+      "storedAs": "dynamic-analysis-20260417/19-app-cess-js/dom.html.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/19-app-cess-js/forms.json",
+      "storedAs": "dynamic-analysis-20260417/19-app-cess-js/forms.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/19-app-cess-js/frames.json",
+      "storedAs": "dynamic-analysis-20260417/19-app-cess-js/frames.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/19-app-cess-js/links.json",
+      "storedAs": "dynamic-analysis-20260417/19-app-cess-js/links.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/19-app-cess-js/network.json",
+      "storedAs": "dynamic-analysis-20260417/19-app-cess-js/network.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/19-app-cess-js/resources/001-https_rk.dongybt.com_app_cess_index.php_id_5.js",
+      "storedAs": "dynamic-analysis-20260417/19-app-cess-js/resources/001-https_rk.dongybt.com_app_cess_index.php_id_5.js.txt",
+      "mode": "text-only"
+    },
+    {
+      "original": "dynamic-analysis-20260417/19-app-cess-js/scripts.json",
+      "storedAs": "dynamic-analysis-20260417/19-app-cess-js/scripts.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/19-app-cess-js/summary.json",
+      "storedAs": "dynamic-analysis-20260417/19-app-cess-js/summary.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/index.json",
+      "storedAs": "dynamic-analysis-20260417/index.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/report.json",
+      "storedAs": "dynamic-analysis-20260417/report.json",
+      "mode": "binary-or-data"
+    },
+    {
+      "original": "dynamic-analysis-20260417/report.md",
+      "storedAs": "dynamic-analysis-20260417/report.md",
+      "mode": "binary-or-data"
+    }
+  ]
+}

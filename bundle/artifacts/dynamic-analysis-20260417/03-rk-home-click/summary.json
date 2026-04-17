@@ -1,0 +1,16 @@
+{
+  "scenario": "03-rk-home-click",
+  "url": "hxxps://rk[.]dongybt[.]com/",
+  "finalLocation": "hxxps://rk[.]dongybt[.]com/",
+  "title": "学生资料",
+  "readyState": "complete",
+  "actionResults": [
+    {
+      "label": "click maxbox",
+      "result": {
+        "href": "hxxps://rk[.]dongybt[.]com/"
+      },
+      "exceptionDetails": null
+    }
+  ]
+}

@@ -1,0 +1,1879 @@
+[
+  {
+    "requestId": "2703E4F815ED8885D13F3B92EE4ED431",
+    "sequence": 1,
+    "url": "hxxps://rk[.]dongybt[.]com/step_phone/",
+    "method": "GET",
+    "resourceType": "Document",
+    "documentURL": "hxxps://rk[.]dongybt[.]com/step_phone/",
+    "hasPostData": false,
+    "postData": null,
+    "initiator": {
+      "type": "other"
+    },
+    "frameId": "2777D294D332A95733EC9F8D7DC244C7",
+    "loaderId": "2703E4F815ED8885D13F3B92EE4ED431",
+    "timestamp": 5479.586171,
+    "wallTime": 1776429629.458185,
+    "status": 200,
+    "statusText": "",
+    "mimeType": "text/html",
+    "protocol": "h2",
+    "remoteIPAddress": "127.0.0.1",
+    "remotePort": 7890,
+    "responseHeaders": {
+      "alt-svc": "quic=\":443\"; h3=\":443\"; h3-29=\":443\"; h3-27=\":443\";h3-25=\":443\"; h3-T050=\":443\"; h3-Q050=\":443\";h3-Q049=\":443\";h3-Q048=\":443\"; h3-Q046=\":443\"; h3-Q043=\":443\"",
+      "content-encoding": "gzip",
+      "content-type": "text/html",
+      "date": "Fri, 17 Apr 2026 12:40:29 GMT",
+      "etag": "W/\"695aa88e-2311\"",
+      "last-modified": "Sun, 04 Jan 2026 17:51:10 GMT",
+      "server": "nginx",
+      "strict-transport-security": "max-age=31536000",
+      "vary": "Accept-Encoding"
+    },
+    "fromDiskCache": false,
+    "fromServiceWorker": false,
+    "securityDetails": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "dongybt[.]com",
+      "sanList": [
+        "*.dongybt[.]com",
+        "dongybt[.]com"
+      ],
+      "issuer": "R12",
+      "validFrom": 1776146404,
+      "validTo": 1783922403,
+      "signedCertificateTimestampList": [
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "DigiCert 'Wyvern2026h2'",
+          "logId": "C2317E574519A345EE7F38DEB29041EBC7C2215A22BF7FD5B5AD769AD90E52CD",
+          "timestamp": 1776149914493,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022068B58861F94C4766B8A32D70987D530D99A380A6198AA45041C0077D3A6D91C9022039657385E379516BD3DFD773858D4E5BCAAE27BAE3B18CCF8A0DF0BF5E7ED26D"
+        },
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "IPng Networks 'Halloumi2026h2a'",
+          "logId": "26E3646E58692123BC343F4724359B3792CD245A88D815D39333FD9918AB4723",
+          "timestamp": 1776149914545,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022047D9D3AD6C5A4A3560C06548E249E7EFBDCF52CD83AD809291C6501F91E46AA302203273D820B8CAB8144D478424D2CFD0740254F8A9EE3E1208F075190D1A3A53F4"
+        }
+      ],
+      "certificateTransparencyCompliance": "compliant",
+      "serverSignatureAlgorithm": 2052,
+      "encryptedClientHello": false
+    },
+    "finished": true,
+    "encodedDataLength": 2793,
+    "bodyError": "No resource with given identifier found"
+  },
+  {
+    "requestId": "3553.2",
+    "sequence": 2,
+    "url": "hxxps://rk[.]dongybt[.]com/step_phone/images/m.css",
+    "method": "GET",
+    "resourceType": "Stylesheet",
+    "documentURL": "hxxps://rk[.]dongybt[.]com/step_phone/",
+    "hasPostData": false,
+    "postData": null,
+    "initiator": {
+      "type": "parser",
+      "url": "hxxps://rk[.]dongybt[.]com/step_phone/",
+      "lineNumber": 8,
+      "columnNumber": 43
+    },
+    "frameId": "2777D294D332A95733EC9F8D7DC244C7",
+    "loaderId": "2703E4F815ED8885D13F3B92EE4ED431",
+    "timestamp": 5480.07785,
+    "wallTime": 1776429629.949902,
+    "status": 200,
+    "statusText": "",
+    "mimeType": "text/css",
+    "protocol": "h2",
+    "remoteIPAddress": "127.0.0.1",
+    "remotePort": 7890,
+    "responseHeaders": {
+      "strict-transport-security": "max-age=31536000",
+      "cache-control": "max-age=43200",
+      "content-encoding": "gzip",
+      "etag": "W/\"6707e0fe-127e\"",
+      "expires": "Sat, 18 Apr 2026 00:40:30 GMT",
+      "alt-svc": "quic=\":443\"; h3=\":443\"; h3-29=\":443\"; h3-27=\":443\";h3-25=\":443\"; h3-T050=\":443\"; h3-Q050=\":443\";h3-Q049=\":443\";h3-Q048=\":443\"; h3-Q046=\":443\"; h3-Q043=\":443\"",
+      "date": "Fri, 17 Apr 2026 12:40:30 GMT",
+      "content-type": "text/css",
+      "last-modified": "Thu, 10 Oct 2024 14:13:18 GMT",
+      "server": "nginx",
+      "vary": "Accept-Encoding"
+    },
+    "fromDiskCache": false,
+    "fromServiceWorker": false,
+    "securityDetails": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "dongybt[.]com",
+      "sanList": [
+        "*.dongybt[.]com",
+        "dongybt[.]com"
+      ],
+      "issuer": "R12",
+      "validFrom": 1776146404,
+      "validTo": 1783922403,
+      "signedCertificateTimestampList": [
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "DigiCert 'Wyvern2026h2'",
+          "logId": "C2317E574519A345EE7F38DEB29041EBC7C2215A22BF7FD5B5AD769AD90E52CD",
+          "timestamp": 1776149914493,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022068B58861F94C4766B8A32D70987D530D99A380A6198AA45041C0077D3A6D91C9022039657385E379516BD3DFD773858D4E5BCAAE27BAE3B18CCF8A0DF0BF5E7ED26D"
+        },
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "IPng Networks 'Halloumi2026h2a'",
+          "logId": "26E3646E58692123BC343F4724359B3792CD245A88D815D39333FD9918AB4723",
+          "timestamp": 1776149914545,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022047D9D3AD6C5A4A3560C06548E249E7EFBDCF52CD83AD809291C6501F91E46AA302203273D820B8CAB8144D478424D2CFD0740254F8A9EE3E1208F075190D1A3A53F4"
+        }
+      ],
+      "certificateTransparencyCompliance": "compliant",
+      "serverSignatureAlgorithm": 2052,
+      "encryptedClientHello": false
+    },
+    "finished": true,
+    "encodedDataLength": 1878
+  },
+  {
+    "requestId": "3553.3",
+    "sequence": 3,
+    "url": "hxxps://rk[.]dongybt[.]com/step_phone/images/jquery.min.js",
+    "method": "GET",
+    "resourceType": "Script",
+    "documentURL": "hxxps://rk[.]dongybt[.]com/step_phone/",
+    "hasPostData": false,
+    "postData": null,
+    "initiator": {
+      "type": "parser",
+      "url": "hxxps://rk[.]dongybt[.]com/step_phone/",
+      "lineNumber": 9,
+      "columnNumber": 58
+    },
+    "frameId": "2777D294D332A95733EC9F8D7DC244C7",
+    "loaderId": "2703E4F815ED8885D13F3B92EE4ED431",
+    "timestamp": 5480.078195,
+    "wallTime": 1776429629.950217,
+    "status": 200,
+    "statusText": "",
+    "mimeType": "application/javascript",
+    "protocol": "h2",
+    "remoteIPAddress": "127.0.0.1",
+    "remotePort": 7890,
+    "responseHeaders": {
+      "strict-transport-security": "max-age=31536000",
+      "cache-control": "max-age=43200",
+      "content-encoding": "gzip",
+      "etag": "W/\"62303eae-14e98\"",
+      "expires": "Sat, 18 Apr 2026 00:40:30 GMT",
+      "alt-svc": "quic=\":443\"; h3=\":443\"; h3-29=\":443\"; h3-27=\":443\";h3-25=\":443\"; h3-T050=\":443\"; h3-Q050=\":443\";h3-Q049=\":443\";h3-Q048=\":443\"; h3-Q046=\":443\"; h3-Q043=\":443\"",
+      "date": "Fri, 17 Apr 2026 12:40:30 GMT",
+      "content-type": "application/javascript",
+      "last-modified": "Tue, 15 Mar 2022 07:22:22 GMT",
+      "server": "nginx",
+      "vary": "Accept-Encoding"
+    },
+    "fromDiskCache": false,
+    "fromServiceWorker": false,
+    "securityDetails": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "dongybt[.]com",
+      "sanList": [
+        "*.dongybt[.]com",
+        "dongybt[.]com"
+      ],
+      "issuer": "R12",
+      "validFrom": 1776146404,
+      "validTo": 1783922403,
+      "signedCertificateTimestampList": [
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "DigiCert 'Wyvern2026h2'",
+          "logId": "C2317E574519A345EE7F38DEB29041EBC7C2215A22BF7FD5B5AD769AD90E52CD",
+          "timestamp": 1776149914493,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022068B58861F94C4766B8A32D70987D530D99A380A6198AA45041C0077D3A6D91C9022039657385E379516BD3DFD773858D4E5BCAAE27BAE3B18CCF8A0DF0BF5E7ED26D"
+        },
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "IPng Networks 'Halloumi2026h2a'",
+          "logId": "26E3646E58692123BC343F4724359B3792CD245A88D815D39333FD9918AB4723",
+          "timestamp": 1776149914545,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022047D9D3AD6C5A4A3560C06548E249E7EFBDCF52CD83AD809291C6501F91E46AA302203273D820B8CAB8144D478424D2CFD0740254F8A9EE3E1208F075190D1A3A53F4"
+        }
+      ],
+      "certificateTransparencyCompliance": "compliant",
+      "serverSignatureAlgorithm": 2052,
+      "encryptedClientHello": false
+    },
+    "finished": true,
+    "encodedDataLength": 30522,
+    "bodyError": "No resource with given identifier found"
+  },
+  {
+    "requestId": "3553.4",
+    "sequence": 4,
+    "url": "hxxps://rk[.]dongybt[.]com/app/data.js",
+    "method": "GET",
+    "resourceType": "Script",
+    "documentURL": "hxxps://rk[.]dongybt[.]com/step_phone/",
+    "hasPostData": false,
+    "postData": null,
+    "initiator": {
+      "type": "parser",
+      "url": "hxxps://rk[.]dongybt[.]com/step_phone/",
+      "lineNumber": 10,
+      "columnNumber": 29
+    },
+    "frameId": "2777D294D332A95733EC9F8D7DC244C7",
+    "loaderId": "2703E4F815ED8885D13F3B92EE4ED431",
+    "timestamp": 5480.078301,
+    "wallTime": 1776429629.950326,
+    "status": 200,
+    "statusText": "",
+    "mimeType": "application/javascript",
+    "protocol": "h2",
+    "remoteIPAddress": "127.0.0.1",
+    "remotePort": 7890,
+    "responseHeaders": {
+      "strict-transport-security": "max-age=31536000",
+      "cache-control": "max-age=43200",
+      "content-encoding": "gzip",
+      "etag": "W/\"68d6ab52-1a81\"",
+      "expires": "Sat, 18 Apr 2026 00:40:30 GMT",
+      "alt-svc": "quic=\":443\"; h3=\":443\"; h3-29=\":443\"; h3-27=\":443\";h3-25=\":443\"; h3-T050=\":443\"; h3-Q050=\":443\";h3-Q049=\":443\";h3-Q048=\":443\"; h3-Q046=\":443\"; h3-Q043=\":443\"",
+      "date": "Fri, 17 Apr 2026 12:40:30 GMT",
+      "content-type": "application/javascript",
+      "last-modified": "Fri, 26 Sep 2025 15:03:46 GMT",
+      "server": "nginx",
+      "vary": "Accept-Encoding"
+    },
+    "fromDiskCache": false,
+    "fromServiceWorker": false,
+    "securityDetails": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "dongybt[.]com",
+      "sanList": [
+        "*.dongybt[.]com",
+        "dongybt[.]com"
+      ],
+      "issuer": "R12",
+      "validFrom": 1776146404,
+      "validTo": 1783922403,
+      "signedCertificateTimestampList": [
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "DigiCert 'Wyvern2026h2'",
+          "logId": "C2317E574519A345EE7F38DEB29041EBC7C2215A22BF7FD5B5AD769AD90E52CD",
+          "timestamp": 1776149914493,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022068B58861F94C4766B8A32D70987D530D99A380A6198AA45041C0077D3A6D91C9022039657385E379516BD3DFD773858D4E5BCAAE27BAE3B18CCF8A0DF0BF5E7ED26D"
+        },
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "IPng Networks 'Halloumi2026h2a'",
+          "logId": "26E3646E58692123BC343F4724359B3792CD245A88D815D39333FD9918AB4723",
+          "timestamp": 1776149914545,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022047D9D3AD6C5A4A3560C06548E249E7EFBDCF52CD83AD809291C6501F91E46AA302203273D820B8CAB8144D478424D2CFD0740254F8A9EE3E1208F075190D1A3A53F4"
+        }
+      ],
+      "certificateTransparencyCompliance": "compliant",
+      "serverSignatureAlgorithm": 2052,
+      "encryptedClientHello": false
+    },
+    "finished": true,
+    "encodedDataLength": 2469,
+    "bodyError": "No resource with given identifier found"
+  },
+  {
+    "requestId": "3553.5",
+    "sequence": 5,
+    "url": "hxxps://rk[.]dongybt[.]com/step_phone/images/0.png",
+    "method": "GET",
+    "resourceType": "Image",
+    "documentURL": "hxxps://rk[.]dongybt[.]com/step_phone/",
+    "hasPostData": false,
+    "postData": null,
+    "initiator": {
+      "type": "parser",
+      "url": "hxxps://rk[.]dongybt[.]com/step_phone/",
+      "lineNumber": 37,
+      "columnNumber": 630
+    },
+    "frameId": "2777D294D332A95733EC9F8D7DC244C7",
+    "loaderId": "2703E4F815ED8885D13F3B92EE4ED431",
+    "timestamp": 5480.078395,
+    "wallTime": 1776429629.95042,
+    "status": 200,
+    "statusText": "",
+    "mimeType": "image/png",
+    "protocol": "h2",
+    "remoteIPAddress": "127.0.0.1",
+    "remotePort": 7890,
+    "responseHeaders": {
+      "strict-transport-security": "max-age=31536000",
+      "cache-control": "max-age=2592000",
+      "etag": "\"62303eae-230\"",
+      "expires": "Sun, 17 May 2026 12:40:30 GMT",
+      "accept-ranges": "bytes",
+      "alt-svc": "quic=\":443\"; h3=\":443\"; h3-29=\":443\"; h3-27=\":443\";h3-25=\":443\"; h3-T050=\":443\"; h3-Q050=\":443\";h3-Q049=\":443\";h3-Q048=\":443\"; h3-Q046=\":443\"; h3-Q043=\":443\"",
+      "content-length": "560",
+      "date": "Fri, 17 Apr 2026 12:40:30 GMT",
+      "content-type": "image/png",
+      "last-modified": "Tue, 15 Mar 2022 07:22:22 GMT",
+      "server": "nginx"
+    },
+    "fromDiskCache": false,
+    "fromServiceWorker": false,
+    "securityDetails": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "dongybt[.]com",
+      "sanList": [
+        "*.dongybt[.]com",
+        "dongybt[.]com"
+      ],
+      "issuer": "R12",
+      "validFrom": 1776146404,
+      "validTo": 1783922403,
+      "signedCertificateTimestampList": [
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "DigiCert 'Wyvern2026h2'",
+          "logId": "C2317E574519A345EE7F38DEB29041EBC7C2215A22BF7FD5B5AD769AD90E52CD",
+          "timestamp": 1776149914493,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022068B58861F94C4766B8A32D70987D530D99A380A6198AA45041C0077D3A6D91C9022039657385E379516BD3DFD773858D4E5BCAAE27BAE3B18CCF8A0DF0BF5E7ED26D"
+        },
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "IPng Networks 'Halloumi2026h2a'",
+          "logId": "26E3646E58692123BC343F4724359B3792CD245A88D815D39333FD9918AB4723",
+          "timestamp": 1776149914545,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022047D9D3AD6C5A4A3560C06548E249E7EFBDCF52CD83AD809291C6501F91E46AA302203273D820B8CAB8144D478424D2CFD0740254F8A9EE3E1208F075190D1A3A53F4"
+        }
+      ],
+      "certificateTransparencyCompliance": "compliant",
+      "serverSignatureAlgorithm": 2052,
+      "encryptedClientHello": false
+    },
+    "finished": true,
+    "encodedDataLength": 906
+  },
+  {
+    "requestId": "3553.6",
+    "sequence": 6,
+    "url": "hxxps://rk[.]dongybt[.]com/step_phone/images/1.png",
+    "method": "GET",
+    "resourceType": "Image",
+    "documentURL": "hxxps://rk[.]dongybt[.]com/step_phone/",
+    "hasPostData": false,
+    "postData": null,
+    "initiator": {
+      "type": "parser",
+      "url": "hxxps://rk[.]dongybt[.]com/step_phone/",
+      "lineNumber": 37,
+      "columnNumber": 844
+    },
+    "frameId": "2777D294D332A95733EC9F8D7DC244C7",
+    "loaderId": "2703E4F815ED8885D13F3B92EE4ED431",
+    "timestamp": 5480.078484,
+    "wallTime": 1776429629.950502,
+    "status": 200,
+    "statusText": "",
+    "mimeType": "image/png",
+    "protocol": "h2",
+    "remoteIPAddress": "127.0.0.1",
+    "remotePort": 7890,
+    "responseHeaders": {
+      "strict-transport-security": "max-age=31536000",
+      "cache-control": "max-age=2592000",
+      "content-encoding": "gzip",
+      "etag": "W/\"62303eae-70f\"",
+      "expires": "Sun, 17 May 2026 12:40:30 GMT",
+      "alt-svc": "quic=\":443\"; h3=\":443\"; h3-29=\":443\"; h3-27=\":443\";h3-25=\":443\"; h3-T050=\":443\"; h3-Q050=\":443\";h3-Q049=\":443\";h3-Q048=\":443\"; h3-Q046=\":443\"; h3-Q043=\":443\"",
+      "date": "Fri, 17 Apr 2026 12:40:30 GMT",
+      "content-type": "image/png",
+      "last-modified": "Tue, 15 Mar 2022 07:22:22 GMT",
+      "server": "nginx",
+      "vary": "Accept-Encoding"
+    },
+    "fromDiskCache": false,
+    "fromServiceWorker": false,
+    "securityDetails": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "dongybt[.]com",
+      "sanList": [
+        "*.dongybt[.]com",
+        "dongybt[.]com"
+      ],
+      "issuer": "R12",
+      "validFrom": 1776146404,
+      "validTo": 1783922403,
+      "signedCertificateTimestampList": [
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "DigiCert 'Wyvern2026h2'",
+          "logId": "C2317E574519A345EE7F38DEB29041EBC7C2215A22BF7FD5B5AD769AD90E52CD",
+          "timestamp": 1776149914493,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022068B58861F94C4766B8A32D70987D530D99A380A6198AA45041C0077D3A6D91C9022039657385E379516BD3DFD773858D4E5BCAAE27BAE3B18CCF8A0DF0BF5E7ED26D"
+        },
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "IPng Networks 'Halloumi2026h2a'",
+          "logId": "26E3646E58692123BC343F4724359B3792CD245A88D815D39333FD9918AB4723",
+          "timestamp": 1776149914545,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022047D9D3AD6C5A4A3560C06548E249E7EFBDCF52CD83AD809291C6501F91E46AA302203273D820B8CAB8144D478424D2CFD0740254F8A9EE3E1208F075190D1A3A53F4"
+        }
+      ],
+      "certificateTransparencyCompliance": "compliant",
+      "serverSignatureAlgorithm": 2052,
+      "encryptedClientHello": false
+    },
+    "finished": true,
+    "encodedDataLength": 2187
+  },
+  {
+    "requestId": "3553.7",
+    "sequence": 7,
+    "url": "hxxps://rk[.]dongybt[.]com/step_phone/images/2.png",
+    "method": "GET",
+    "resourceType": "Image",
+    "documentURL": "hxxps://rk[.]dongybt[.]com/step_phone/",
+    "hasPostData": false,
+    "postData": null,
+    "initiator": {
+      "type": "parser",
+      "url": "hxxps://rk[.]dongybt[.]com/step_phone/",
+      "lineNumber": 37,
+      "columnNumber": 1698
+    },
+    "frameId": "2777D294D332A95733EC9F8D7DC244C7",
+    "loaderId": "2703E4F815ED8885D13F3B92EE4ED431",
+    "timestamp": 5480.078559,
+    "wallTime": 1776429629.950575,
+    "status": 200,
+    "statusText": "",
+    "mimeType": "image/png",
+    "protocol": "h2",
+    "remoteIPAddress": "127.0.0.1",
+    "remotePort": 7890,
+    "responseHeaders": {
+      "strict-transport-security": "max-age=31536000",
+      "cache-control": "max-age=2592000",
+      "etag": "\"62303eae-184\"",
+      "expires": "Sun, 17 May 2026 12:40:31 GMT",
+      "accept-ranges": "bytes",
+      "alt-svc": "quic=\":443\"; h3=\":443\"; h3-29=\":443\"; h3-27=\":443\";h3-25=\":443\"; h3-T050=\":443\"; h3-Q050=\":443\";h3-Q049=\":443\";h3-Q048=\":443\"; h3-Q046=\":443\"; h3-Q043=\":443\"",
+      "content-length": "388",
+      "date": "Fri, 17 Apr 2026 12:40:31 GMT",
+      "content-type": "image/png",
+      "last-modified": "Tue, 15 Mar 2022 07:22:22 GMT",
+      "server": "nginx"
+    },
+    "fromDiskCache": false,
+    "fromServiceWorker": false,
+    "securityDetails": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "dongybt[.]com",
+      "sanList": [
+        "*.dongybt[.]com",
+        "dongybt[.]com"
+      ],
+      "issuer": "R12",
+      "validFrom": 1776146404,
+      "validTo": 1783922403,
+      "signedCertificateTimestampList": [
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "DigiCert 'Wyvern2026h2'",
+          "logId": "C2317E574519A345EE7F38DEB29041EBC7C2215A22BF7FD5B5AD769AD90E52CD",
+          "timestamp": 1776149914493,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022068B58861F94C4766B8A32D70987D530D99A380A6198AA45041C0077D3A6D91C9022039657385E379516BD3DFD773858D4E5BCAAE27BAE3B18CCF8A0DF0BF5E7ED26D"
+        },
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "IPng Networks 'Halloumi2026h2a'",
+          "logId": "26E3646E58692123BC343F4724359B3792CD245A88D815D39333FD9918AB4723",
+          "timestamp": 1776149914545,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022047D9D3AD6C5A4A3560C06548E249E7EFBDCF52CD83AD809291C6501F91E46AA302203273D820B8CAB8144D478424D2CFD0740254F8A9EE3E1208F075190D1A3A53F4"
+        }
+      ],
+      "certificateTransparencyCompliance": "compliant",
+      "serverSignatureAlgorithm": 2052,
+      "encryptedClientHello": false
+    },
+    "finished": true,
+    "encodedDataLength": 734
+  },
+  {
+    "requestId": "3553.15",
+    "sequence": 8,
+    "url": "hxxps://rk[.]dongybt[.]com/app/data.php?sv=js&0.4919679286432903",
+    "method": "GET",
+    "resourceType": "Script",
+    "documentURL": "hxxps://rk[.]dongybt[.]com/step_phone/",
+    "hasPostData": false,
+    "postData": null,
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "",
+            "scriptId": "6",
+            "url": "hxxps://rk[.]dongybt[.]com/app/data.js",
+            "lineNumber": 0,
+            "columnNumber": 9
+          }
+        ]
+      }
+    },
+    "frameId": "2777D294D332A95733EC9F8D7DC244C7",
+    "loaderId": "2703E4F815ED8885D13F3B92EE4ED431",
+    "timestamp": 5480.911024,
+    "wallTime": 1776429630.783241,
+    "status": 200,
+    "statusText": "",
+    "mimeType": "text/html",
+    "protocol": "h2",
+    "remoteIPAddress": "127.0.0.1",
+    "remotePort": 7890,
+    "responseHeaders": {
+      "strict-transport-security": "max-age=31536000",
+      "cache-control": "no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
+      "content-encoding": "gzip",
+      "pragma": "no-cache",
+      "expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+      "alt-svc": "quic=\":443\"; h3=\":443\"; h3-29=\":443\"; h3-27=\":443\";h3-25=\":443\"; h3-T050=\":443\"; h3-Q050=\":443\";h3-Q049=\":443\";h3-Q048=\":443\"; h3-Q046=\":443\"; h3-Q043=\":443\"",
+      "date": "Fri, 17 Apr 2026 12:40:31 GMT",
+      "content-type": "text/html; charset=UTF-8",
+      "vary": "Accept-Encoding",
+      "server": "nginx"
+    },
+    "fromDiskCache": false,
+    "fromServiceWorker": false,
+    "securityDetails": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "dongybt[.]com",
+      "sanList": [
+        "*.dongybt[.]com",
+        "dongybt[.]com"
+      ],
+      "issuer": "R12",
+      "validFrom": 1776146404,
+      "validTo": 1783922403,
+      "signedCertificateTimestampList": [
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "DigiCert 'Wyvern2026h2'",
+          "logId": "C2317E574519A345EE7F38DEB29041EBC7C2215A22BF7FD5B5AD769AD90E52CD",
+          "timestamp": 1776149914493,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022068B58861F94C4766B8A32D70987D530D99A380A6198AA45041C0077D3A6D91C9022039657385E379516BD3DFD773858D4E5BCAAE27BAE3B18CCF8A0DF0BF5E7ED26D"
+        },
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "IPng Networks 'Halloumi2026h2a'",
+          "logId": "26E3646E58692123BC343F4724359B3792CD245A88D815D39333FD9918AB4723",
+          "timestamp": 1776149914545,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022047D9D3AD6C5A4A3560C06548E249E7EFBDCF52CD83AD809291C6501F91E46AA302203273D820B8CAB8144D478424D2CFD0740254F8A9EE3E1208F075190D1A3A53F4"
+        }
+      ],
+      "certificateTransparencyCompliance": "compliant",
+      "serverSignatureAlgorithm": 2052,
+      "encryptedClientHello": false
+    },
+    "finished": true,
+    "encodedDataLength": 614,
+    "bodyError": "No resource with given identifier found"
+  },
+  {
+    "requestId": "3553.17",
+    "sequence": 9,
+    "url": "hxxps://rk[.]dongybt[.]com/app/cess/index.php?id=5",
+    "method": "GET",
+    "resourceType": "Script",
+    "documentURL": "hxxps://rk[.]dongybt[.]com/step_phone/",
+    "hasPostData": false,
+    "postData": null,
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "",
+            "scriptId": "6",
+            "url": "hxxps://rk[.]dongybt[.]com/app/data.js",
+            "lineNumber": 0,
+            "columnNumber": 9
+          }
+        ]
+      },
+      "lineNumber": 0,
+      "columnNumber": 106
+    },
+    "frameId": "2777D294D332A95733EC9F8D7DC244C7",
+    "loaderId": "2703E4F815ED8885D13F3B92EE4ED431",
+    "timestamp": 5480.911394,
+    "wallTime": 1776429630.783416,
+    "status": 200,
+    "statusText": "",
+    "mimeType": "application/javascript",
+    "protocol": "h2",
+    "remoteIPAddress": "127.0.0.1",
+    "remotePort": 7890,
+    "responseHeaders": {
+      "strict-transport-security": "max-age=31536000",
+      "content-encoding": "gzip",
+      "access-control-allow-origin": "*",
+      "alt-svc": "quic=\":443\"; h3=\":443\"; h3-29=\":443\"; h3-27=\":443\";h3-25=\":443\"; h3-T050=\":443\"; h3-Q050=\":443\";h3-Q049=\":443\";h3-Q048=\":443\"; h3-Q046=\":443\"; h3-Q043=\":443\"",
+      "date": "Fri, 17 Apr 2026 12:40:31 GMT",
+      "content-type": "application/javascript;charset=utf-8",
+      "vary": "Accept-Encoding",
+      "server": "nginx"
+    },
+    "fromDiskCache": false,
+    "fromServiceWorker": false,
+    "securityDetails": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "dongybt[.]com",
+      "sanList": [
+        "*.dongybt[.]com",
+        "dongybt[.]com"
+      ],
+      "issuer": "R12",
+      "validFrom": 1776146404,
+      "validTo": 1783922403,
+      "signedCertificateTimestampList": [
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "DigiCert 'Wyvern2026h2'",
+          "logId": "C2317E574519A345EE7F38DEB29041EBC7C2215A22BF7FD5B5AD769AD90E52CD",
+          "timestamp": 1776149914493,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022068B58861F94C4766B8A32D70987D530D99A380A6198AA45041C0077D3A6D91C9022039657385E379516BD3DFD773858D4E5BCAAE27BAE3B18CCF8A0DF0BF5E7ED26D"
+        },
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "IPng Networks 'Halloumi2026h2a'",
+          "logId": "26E3646E58692123BC343F4724359B3792CD245A88D815D39333FD9918AB4723",
+          "timestamp": 1776149914545,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022047D9D3AD6C5A4A3560C06548E249E7EFBDCF52CD83AD809291C6501F91E46AA302203273D820B8CAB8144D478424D2CFD0740254F8A9EE3E1208F075190D1A3A53F4"
+        }
+      ],
+      "certificateTransparencyCompliance": "compliant",
+      "serverSignatureAlgorithm": 2052,
+      "encryptedClientHello": false
+    },
+    "finished": true,
+    "encodedDataLength": 655,
+    "bodyError": "No resource with given identifier found"
+  },
+  {
+    "requestId": "3553.19",
+    "sequence": 10,
+    "url": "hxxps://rk[.]dongybt[.]com/app/cess/index.php?id=5&ac=sv&tt=%E8%BA%AB%E4%BB%BD%E9%AA%8C%E8%AF%81&hr=https%3A%2F%2Frk[.]dongybt[.]com%2Fstep_phone%2F&sc=1050-1680&rn=0.05636384002868777",
+    "method": "GET",
+    "resourceType": "Image",
+    "documentURL": "hxxps://rk[.]dongybt[.]com/step_phone/",
+    "hasPostData": false,
+    "postData": null,
+    "initiator": {
+      "type": "parser",
+      "url": "hxxps://rk[.]dongybt[.]com/step_phone/",
+      "lineNumber": 10,
+      "columnNumber": 38
+    },
+    "frameId": "2777D294D332A95733EC9F8D7DC244C7",
+    "loaderId": "2703E4F815ED8885D13F3B92EE4ED431",
+    "timestamp": 5481.392023,
+    "wallTime": 1776429631.264059,
+    "status": 200,
+    "statusText": "",
+    "mimeType": "application/json",
+    "protocol": "h2",
+    "remoteIPAddress": "127.0.0.1",
+    "remotePort": 7890,
+    "responseHeaders": {
+      "strict-transport-security": "max-age=31536000",
+      "content-encoding": "gzip",
+      "access-control-allow-origin": "*",
+      "alt-svc": "quic=\":443\"; h3=\":443\"; h3-29=\":443\"; h3-27=\":443\";h3-25=\":443\"; h3-T050=\":443\"; h3-Q050=\":443\";h3-Q049=\":443\";h3-Q048=\":443\"; h3-Q046=\":443\"; h3-Q043=\":443\"",
+      "date": "Fri, 17 Apr 2026 12:40:31 GMT",
+      "content-type": "application/json",
+      "vary": "Accept-Encoding",
+      "server": "nginx"
+    },
+    "fromDiskCache": false,
+    "fromServiceWorker": false,
+    "securityDetails": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "dongybt[.]com",
+      "sanList": [
+        "*.dongybt[.]com",
+        "dongybt[.]com"
+      ],
+      "issuer": "R12",
+      "validFrom": 1776146404,
+      "validTo": 1783922403,
+      "signedCertificateTimestampList": [
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "DigiCert 'Wyvern2026h2'",
+          "logId": "C2317E574519A345EE7F38DEB29041EBC7C2215A22BF7FD5B5AD769AD90E52CD",
+          "timestamp": 1776149914493,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022068B58861F94C4766B8A32D70987D530D99A380A6198AA45041C0077D3A6D91C9022039657385E379516BD3DFD773858D4E5BCAAE27BAE3B18CCF8A0DF0BF5E7ED26D"
+        },
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "IPng Networks 'Halloumi2026h2a'",
+          "logId": "26E3646E58692123BC343F4724359B3792CD245A88D815D39333FD9918AB4723",
+          "timestamp": 1776149914545,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022047D9D3AD6C5A4A3560C06548E249E7EFBDCF52CD83AD809291C6501F91E46AA302203273D820B8CAB8144D478424D2CFD0740254F8A9EE3E1208F075190D1A3A53F4"
+        }
+      ],
+      "certificateTransparencyCompliance": "compliant",
+      "serverSignatureAlgorithm": 2052,
+      "encryptedClientHello": false
+    },
+    "finished": true,
+    "encodedDataLength": 371
+  },
+  {
+    "requestId": "3553.27",
+    "sequence": 11,
+    "url": "hxxps://rk[.]dongybt[.]com/app/data.php?sv=ZXlKaFkzUWlPaUp6ZGlJc0ltUmhkR0VpT25zaWNHaHZibVVpT2lJeE16Z3dNREV6T0RBd01DSjlmUT09",
+    "method": "GET",
+    "resourceType": "XHR",
+    "documentURL": "hxxps://rk[.]dongybt[.]com/step_phone/",
+    "hasPostData": false,
+    "postData": null,
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "send",
+            "scriptId": "5",
+            "url": "hxxps://rk[.]dongybt[.]com/step_phone/images/jquery.min.js",
+            "lineNumber": 3,
+            "columnNumber": 16026
+          },
+          {
+            "functionName": "ajax",
+            "scriptId": "5",
+            "url": "hxxps://rk[.]dongybt[.]com/step_phone/images/jquery.min.js",
+            "lineNumber": 3,
+            "columnNumber": 11578
+          },
+          {
+            "functionName": "n.<computed>",
+            "scriptId": "5",
+            "url": "hxxps://rk[.]dongybt[.]com/step_phone/images/jquery.min.js",
+            "lineNumber": 3,
+            "columnNumber": 12573
+          },
+          {
+            "functionName": "ds",
+            "scriptId": "6",
+            "url": "hxxps://rk[.]dongybt[.]com/app/data.js",
+            "lineNumber": 3,
+            "columnNumber": 3
+          },
+          {
+            "functionName": "",
+            "scriptId": "10",
+            "url": "",
+            "lineNumber": 0,
+            "columnNumber": 74
+          },
+          {
+            "functionName": "",
+            "scriptId": "10",
+            "url": "",
+            "lineNumber": 0,
+            "columnNumber": 133
+          }
+        ]
+      }
+    },
+    "frameId": "2777D294D332A95733EC9F8D7DC244C7",
+    "loaderId": "2703E4F815ED8885D13F3B92EE4ED431",
+    "timestamp": 5482.730188,
+    "wallTime": 1776429632.602833,
+    "status": 200,
+    "statusText": "",
+    "mimeType": "text/html",
+    "protocol": "h2",
+    "remoteIPAddress": "127.0.0.1",
+    "remotePort": 7890,
+    "responseHeaders": {
+      "strict-transport-security": "max-age=31536000",
+      "cache-control": "no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
+      "content-encoding": "gzip",
+      "pragma": "no-cache",
+      "expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+      "alt-svc": "quic=\":443\"; h3=\":443\"; h3-29=\":443\"; h3-27=\":443\";h3-25=\":443\"; h3-T050=\":443\"; h3-Q050=\":443\";h3-Q049=\":443\";h3-Q048=\":443\"; h3-Q046=\":443\"; h3-Q043=\":443\"",
+      "date": "Fri, 17 Apr 2026 12:40:32 GMT",
+      "content-type": "text/html; charset=UTF-8",
+      "vary": "Accept-Encoding",
+      "server": "nginx"
+    },
+    "fromDiskCache": false,
+    "fromServiceWorker": false,
+    "securityDetails": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "dongybt[.]com",
+      "sanList": [
+        "*.dongybt[.]com",
+        "dongybt[.]com"
+      ],
+      "issuer": "R12",
+      "validFrom": 1776146404,
+      "validTo": 1783922403,
+      "signedCertificateTimestampList": [
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "DigiCert 'Wyvern2026h2'",
+          "logId": "C2317E574519A345EE7F38DEB29041EBC7C2215A22BF7FD5B5AD769AD90E52CD",
+          "timestamp": 1776149914493,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022068B58861F94C4766B8A32D70987D530D99A380A6198AA45041C0077D3A6D91C9022039657385E379516BD3DFD773858D4E5BCAAE27BAE3B18CCF8A0DF0BF5E7ED26D"
+        },
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "IPng Networks 'Halloumi2026h2a'",
+          "logId": "26E3646E58692123BC343F4724359B3792CD245A88D815D39333FD9918AB4723",
+          "timestamp": 1776149914545,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022047D9D3AD6C5A4A3560C06548E249E7EFBDCF52CD83AD809291C6501F91E46AA302203273D820B8CAB8144D478424D2CFD0740254F8A9EE3E1208F075190D1A3A53F4"
+        }
+      ],
+      "certificateTransparencyCompliance": "compliant",
+      "serverSignatureAlgorithm": 2052,
+      "encryptedClientHello": false
+    },
+    "finished": true,
+    "encodedDataLength": 535,
+    "bodyError": "No resource with given identifier found"
+  },
+  {
+    "requestId": "EB803608E4C1FA9634F981DF95B75761",
+    "sequence": 12,
+    "url": "hxxps://rk[.]dongybt[.]com/step_code/",
+    "method": "GET",
+    "resourceType": "Document",
+    "documentURL": "hxxps://rk[.]dongybt[.]com/step_code/",
+    "hasPostData": false,
+    "postData": null,
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "dejson",
+            "scriptId": "6",
+            "url": "hxxps://rk[.]dongybt[.]com/app/data.js",
+            "lineNumber": 98,
+            "columnNumber": 30
+          },
+          {
+            "functionName": "",
+            "scriptId": "6",
+            "url": "hxxps://rk[.]dongybt[.]com/app/data.js",
+            "lineNumber": 4,
+            "columnNumber": 6
+          },
+          {
+            "functionName": "i",
+            "scriptId": "5",
+            "url": "hxxps://rk[.]dongybt[.]com/step_phone/images/jquery.min.js",
+            "lineNumber": 1,
+            "columnNumber": 27150
+          },
+          {
+            "functionName": "fireWith",
+            "scriptId": "5",
+            "url": "hxxps://rk[.]dongybt[.]com/step_phone/images/jquery.min.js",
+            "lineNumber": 1,
+            "columnNumber": 27913
+          },
+          {
+            "functionName": "z",
+            "scriptId": "5",
+            "url": "hxxps://rk[.]dongybt[.]com/step_phone/images/jquery.min.js",
+            "lineNumber": 3,
+            "columnNumber": 12119
+          },
+          {
+            "functionName": "",
+            "scriptId": "5",
+            "url": "hxxps://rk[.]dongybt[.]com/step_phone/images/jquery.min.js",
+            "lineNumber": 3,
+            "columnNumber": 15679
+          }
+        ]
+      }
+    },
+    "frameId": "2777D294D332A95733EC9F8D7DC244C7",
+    "loaderId": "EB803608E4C1FA9634F981DF95B75761",
+    "timestamp": 5483.056835,
+    "wallTime": 1776429632.928862,
+    "status": 200,
+    "statusText": "",
+    "mimeType": "text/html",
+    "protocol": "h2",
+    "remoteIPAddress": "127.0.0.1",
+    "remotePort": 7890,
+    "responseHeaders": {
+      "alt-svc": "quic=\":443\"; h3=\":443\"; h3-29=\":443\"; h3-27=\":443\";h3-25=\":443\"; h3-T050=\":443\"; h3-Q050=\":443\";h3-Q049=\":443\";h3-Q048=\":443\"; h3-Q046=\":443\"; h3-Q043=\":443\"",
+      "content-encoding": "gzip",
+      "content-type": "text/html",
+      "date": "Fri, 17 Apr 2026 12:40:33 GMT",
+      "etag": "W/\"678548e8-2976\"",
+      "last-modified": "Mon, 13 Jan 2025 17:10:00 GMT",
+      "server": "nginx",
+      "strict-transport-security": "max-age=31536000",
+      "vary": "Accept-Encoding"
+    },
+    "fromDiskCache": false,
+    "fromServiceWorker": false,
+    "securityDetails": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "dongybt[.]com",
+      "sanList": [
+        "*.dongybt[.]com",
+        "dongybt[.]com"
+      ],
+      "issuer": "R12",
+      "validFrom": 1776146404,
+      "validTo": 1783922403,
+      "signedCertificateTimestampList": [
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "DigiCert 'Wyvern2026h2'",
+          "logId": "C2317E574519A345EE7F38DEB29041EBC7C2215A22BF7FD5B5AD769AD90E52CD",
+          "timestamp": 1776149914493,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022068B58861F94C4766B8A32D70987D530D99A380A6198AA45041C0077D3A6D91C9022039657385E379516BD3DFD773858D4E5BCAAE27BAE3B18CCF8A0DF0BF5E7ED26D"
+        },
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "IPng Networks 'Halloumi2026h2a'",
+          "logId": "26E3646E58692123BC343F4724359B3792CD245A88D815D39333FD9918AB4723",
+          "timestamp": 1776149914545,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022047D9D3AD6C5A4A3560C06548E249E7EFBDCF52CD83AD809291C6501F91E46AA302203273D820B8CAB8144D478424D2CFD0740254F8A9EE3E1208F075190D1A3A53F4"
+        }
+      ],
+      "certificateTransparencyCompliance": "compliant",
+      "serverSignatureAlgorithm": 2052,
+      "encryptedClientHello": false
+    },
+    "finished": true,
+    "encodedDataLength": 3325,
+    "bodyPath": "resources/012-https_rk[.]dongybt[.]com_step_code_.html"
+  },
+  {
+    "requestId": "3553.29",
+    "sequence": 13,
+    "url": "hxxps://rk[.]dongybt[.]com/images/jquery.min.js",
+    "method": "GET",
+    "resourceType": "Script",
+    "documentURL": "hxxps://rk[.]dongybt[.]com/step_code/",
+    "hasPostData": false,
+    "postData": null,
+    "initiator": {
+      "type": "parser",
+      "url": "hxxps://rk[.]dongybt[.]com/step_code/",
+      "lineNumber": 16,
+      "columnNumber": 38
+    },
+    "frameId": "2777D294D332A95733EC9F8D7DC244C7",
+    "loaderId": "EB803608E4C1FA9634F981DF95B75761",
+    "timestamp": 5483.539473,
+    "wallTime": 1776429633.411504,
+    "status": 200,
+    "statusText": "",
+    "mimeType": "application/javascript",
+    "protocol": "h2",
+    "remoteIPAddress": "127.0.0.1",
+    "remotePort": 7890,
+    "responseHeaders": {
+      "strict-transport-security": "max-age=31536000",
+      "cache-control": "max-age=43200",
+      "content-encoding": "gzip",
+      "etag": "W/\"682c8b74-17b90\"",
+      "expires": "Sat, 18 Apr 2026 00:40:33 GMT",
+      "alt-svc": "quic=\":443\"; h3=\":443\"; h3-29=\":443\"; h3-27=\":443\";h3-25=\":443\"; h3-T050=\":443\"; h3-Q050=\":443\";h3-Q049=\":443\";h3-Q048=\":443\"; h3-Q046=\":443\"; h3-Q043=\":443\"",
+      "date": "Fri, 17 Apr 2026 12:40:33 GMT",
+      "content-type": "application/javascript",
+      "last-modified": "Tue, 20 May 2025 14:02:28 GMT",
+      "server": "nginx",
+      "vary": "Accept-Encoding"
+    },
+    "fromDiskCache": false,
+    "fromServiceWorker": false,
+    "securityDetails": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "dongybt[.]com",
+      "sanList": [
+        "*.dongybt[.]com",
+        "dongybt[.]com"
+      ],
+      "issuer": "R12",
+      "validFrom": 1776146404,
+      "validTo": 1783922403,
+      "signedCertificateTimestampList": [
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "DigiCert 'Wyvern2026h2'",
+          "logId": "C2317E574519A345EE7F38DEB29041EBC7C2215A22BF7FD5B5AD769AD90E52CD",
+          "timestamp": 1776149914493,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022068B58861F94C4766B8A32D70987D530D99A380A6198AA45041C0077D3A6D91C9022039657385E379516BD3DFD773858D4E5BCAAE27BAE3B18CCF8A0DF0BF5E7ED26D"
+        },
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "IPng Networks 'Halloumi2026h2a'",
+          "logId": "26E3646E58692123BC343F4724359B3792CD245A88D815D39333FD9918AB4723",
+          "timestamp": 1776149914545,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022047D9D3AD6C5A4A3560C06548E249E7EFBDCF52CD83AD809291C6501F91E46AA302203273D820B8CAB8144D478424D2CFD0740254F8A9EE3E1208F075190D1A3A53F4"
+        }
+      ],
+      "certificateTransparencyCompliance": "compliant",
+      "serverSignatureAlgorithm": 2052,
+      "encryptedClientHello": false
+    },
+    "finished": true,
+    "encodedDataLength": 34411,
+    "bodyPath": "resources/013-https_rk[.]dongybt[.]com_images_jquery.min.js.js"
+  },
+  {
+    "requestId": "3553.30",
+    "sequence": 14,
+    "url": "hxxps://rk[.]dongybt[.]com/app/data.js",
+    "method": "GET",
+    "resourceType": "Script",
+    "documentURL": "hxxps://rk[.]dongybt[.]com/step_code/",
+    "hasPostData": false,
+    "postData": null,
+    "initiator": {
+      "type": "parser",
+      "url": "hxxps://rk[.]dongybt[.]com/step_code/",
+      "lineNumber": 10,
+      "columnNumber": 29
+    },
+    "frameId": "2777D294D332A95733EC9F8D7DC244C7",
+    "loaderId": "EB803608E4C1FA9634F981DF95B75761",
+    "timestamp": 5483.539724,
+    "wallTime": 1776429633.411738,
+    "status": 200,
+    "statusText": "",
+    "mimeType": "application/javascript",
+    "protocol": "h2",
+    "remoteIPAddress": "127.0.0.1",
+    "remotePort": 7890,
+    "responseHeaders": {
+      "strict-transport-security": "max-age=31536000",
+      "cache-control": "max-age=43200",
+      "content-encoding": "gzip",
+      "etag": "W/\"68d6ab52-1a81\"",
+      "expires": "Sat, 18 Apr 2026 00:40:30 GMT",
+      "alt-svc": "quic=\":443\"; h3=\":443\"; h3-29=\":443\"; h3-27=\":443\";h3-25=\":443\"; h3-T050=\":443\"; h3-Q050=\":443\";h3-Q049=\":443\";h3-Q048=\":443\"; h3-Q046=\":443\"; h3-Q043=\":443\"",
+      "date": "Fri, 17 Apr 2026 12:40:30 GMT",
+      "content-type": "application/javascript",
+      "last-modified": "Fri, 26 Sep 2025 15:03:46 GMT",
+      "server": "nginx",
+      "vary": "Accept-Encoding"
+    },
+    "fromDiskCache": false,
+    "fromServiceWorker": false,
+    "securityDetails": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "dongybt[.]com",
+      "sanList": [
+        "*.dongybt[.]com",
+        "dongybt[.]com"
+      ],
+      "issuer": "R12",
+      "validFrom": 1776146404,
+      "validTo": 1783922403,
+      "signedCertificateTimestampList": [
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "DigiCert 'Wyvern2026h2'",
+          "logId": "C2317E574519A345EE7F38DEB29041EBC7C2215A22BF7FD5B5AD769AD90E52CD",
+          "timestamp": 1776149914493,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022068B58861F94C4766B8A32D70987D530D99A380A6198AA45041C0077D3A6D91C9022039657385E379516BD3DFD773858D4E5BCAAE27BAE3B18CCF8A0DF0BF5E7ED26D"
+        },
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "IPng Networks 'Halloumi2026h2a'",
+          "logId": "26E3646E58692123BC343F4724359B3792CD245A88D815D39333FD9918AB4723",
+          "timestamp": 1776149914545,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022047D9D3AD6C5A4A3560C06548E249E7EFBDCF52CD83AD809291C6501F91E46AA302203273D820B8CAB8144D478424D2CFD0740254F8A9EE3E1208F075190D1A3A53F4"
+        }
+      ],
+      "certificateTransparencyCompliance": "compliant",
+      "serverSignatureAlgorithm": 2052,
+      "encryptedClientHello": false
+    },
+    "finished": true,
+    "encodedDataLength": 0,
+    "bodyPath": "resources/014-https_rk[.]dongybt[.]com_app_data.js.js"
+  },
+  {
+    "requestId": "3553.31",
+    "sequence": 15,
+    "url": "hxxps://rk[.]dongybt[.]com/step_code/images/m.css",
+    "method": "GET",
+    "resourceType": "Stylesheet",
+    "documentURL": "hxxps://rk[.]dongybt[.]com/step_code/",
+    "hasPostData": false,
+    "postData": null,
+    "initiator": {
+      "type": "parser",
+      "url": "hxxps://rk[.]dongybt[.]com/step_code/",
+      "lineNumber": 18,
+      "columnNumber": 43
+    },
+    "frameId": "2777D294D332A95733EC9F8D7DC244C7",
+    "loaderId": "EB803608E4C1FA9634F981DF95B75761",
+    "timestamp": 5483.539912,
+    "wallTime": 1776429633.411932,
+    "status": 200,
+    "statusText": "",
+    "mimeType": "text/css",
+    "protocol": "h2",
+    "remoteIPAddress": "127.0.0.1",
+    "remotePort": 7890,
+    "responseHeaders": {
+      "strict-transport-security": "max-age=31536000",
+      "cache-control": "max-age=43200",
+      "content-encoding": "gzip",
+      "etag": "W/\"623041b8-1502\"",
+      "expires": "Sat, 18 Apr 2026 00:40:33 GMT",
+      "alt-svc": "quic=\":443\"; h3=\":443\"; h3-29=\":443\"; h3-27=\":443\";h3-25=\":443\"; h3-T050=\":443\"; h3-Q050=\":443\";h3-Q049=\":443\";h3-Q048=\":443\"; h3-Q046=\":443\"; h3-Q043=\":443\"",
+      "date": "Fri, 17 Apr 2026 12:40:33 GMT",
+      "content-type": "text/css",
+      "last-modified": "Tue, 15 Mar 2022 07:35:20 GMT",
+      "server": "nginx",
+      "vary": "Accept-Encoding"
+    },
+    "fromDiskCache": false,
+    "fromServiceWorker": false,
+    "securityDetails": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "dongybt[.]com",
+      "sanList": [
+        "*.dongybt[.]com",
+        "dongybt[.]com"
+      ],
+      "issuer": "R12",
+      "validFrom": 1776146404,
+      "validTo": 1783922403,
+      "signedCertificateTimestampList": [
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "DigiCert 'Wyvern2026h2'",
+          "logId": "C2317E574519A345EE7F38DEB29041EBC7C2215A22BF7FD5B5AD769AD90E52CD",
+          "timestamp": 1776149914493,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022068B58861F94C4766B8A32D70987D530D99A380A6198AA45041C0077D3A6D91C9022039657385E379516BD3DFD773858D4E5BCAAE27BAE3B18CCF8A0DF0BF5E7ED26D"
+        },
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "IPng Networks 'Halloumi2026h2a'",
+          "logId": "26E3646E58692123BC343F4724359B3792CD245A88D815D39333FD9918AB4723",
+          "timestamp": 1776149914545,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022047D9D3AD6C5A4A3560C06548E249E7EFBDCF52CD83AD809291C6501F91E46AA302203273D820B8CAB8144D478424D2CFD0740254F8A9EE3E1208F075190D1A3A53F4"
+        }
+      ],
+      "certificateTransparencyCompliance": "compliant",
+      "serverSignatureAlgorithm": 2052,
+      "encryptedClientHello": false
+    },
+    "finished": true,
+    "encodedDataLength": 1834
+  },
+  {
+    "requestId": "3553.32",
+    "sequence": 16,
+    "url": "hxxps://rk[.]dongybt[.]com/step_code/images/1j.png",
+    "method": "GET",
+    "resourceType": "Image",
+    "documentURL": "hxxps://rk[.]dongybt[.]com/step_code/",
+    "hasPostData": false,
+    "postData": null,
+    "initiator": {
+      "type": "parser",
+      "url": "hxxps://rk[.]dongybt[.]com/step_code/",
+      "lineNumber": 38,
+      "columnNumber": 87
+    },
+    "frameId": "2777D294D332A95733EC9F8D7DC244C7",
+    "loaderId": "EB803608E4C1FA9634F981DF95B75761",
+    "timestamp": 5483.540013,
+    "wallTime": 1776429633.412025,
+    "status": 200,
+    "statusText": "",
+    "mimeType": "image/png",
+    "protocol": "h2",
+    "remoteIPAddress": "127.0.0.1",
+    "remotePort": 7890,
+    "responseHeaders": {
+      "strict-transport-security": "max-age=31536000",
+      "cache-control": "max-age=2592000",
+      "content-encoding": "gzip",
+      "etag": "W/\"623041b8-1312\"",
+      "expires": "Sun, 17 May 2026 12:40:33 GMT",
+      "alt-svc": "quic=\":443\"; h3=\":443\"; h3-29=\":443\"; h3-27=\":443\";h3-25=\":443\"; h3-T050=\":443\"; h3-Q050=\":443\";h3-Q049=\":443\";h3-Q048=\":443\"; h3-Q046=\":443\"; h3-Q043=\":443\"",
+      "date": "Fri, 17 Apr 2026 12:40:33 GMT",
+      "content-type": "image/png",
+      "last-modified": "Tue, 15 Mar 2022 07:35:20 GMT",
+      "server": "nginx",
+      "vary": "Accept-Encoding"
+    },
+    "fromDiskCache": false,
+    "fromServiceWorker": false,
+    "securityDetails": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "dongybt[.]com",
+      "sanList": [
+        "*.dongybt[.]com",
+        "dongybt[.]com"
+      ],
+      "issuer": "R12",
+      "validFrom": 1776146404,
+      "validTo": 1783922403,
+      "signedCertificateTimestampList": [
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "DigiCert 'Wyvern2026h2'",
+          "logId": "C2317E574519A345EE7F38DEB29041EBC7C2215A22BF7FD5B5AD769AD90E52CD",
+          "timestamp": 1776149914493,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022068B58861F94C4766B8A32D70987D530D99A380A6198AA45041C0077D3A6D91C9022039657385E379516BD3DFD773858D4E5BCAAE27BAE3B18CCF8A0DF0BF5E7ED26D"
+        },
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "IPng Networks 'Halloumi2026h2a'",
+          "logId": "26E3646E58692123BC343F4724359B3792CD245A88D815D39333FD9918AB4723",
+          "timestamp": 1776149914545,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022047D9D3AD6C5A4A3560C06548E249E7EFBDCF52CD83AD809291C6501F91E46AA302203273D820B8CAB8144D478424D2CFD0740254F8A9EE3E1208F075190D1A3A53F4"
+        }
+      ],
+      "certificateTransparencyCompliance": "compliant",
+      "serverSignatureAlgorithm": 2052,
+      "encryptedClientHello": false
+    },
+    "finished": true,
+    "encodedDataLength": 5268
+  },
+  {
+    "requestId": "3553.33",
+    "sequence": 17,
+    "url": "hxxps://rk[.]dongybt[.]com/step_code/images/0.png",
+    "method": "GET",
+    "resourceType": "Image",
+    "documentURL": "hxxps://rk[.]dongybt[.]com/step_code/",
+    "hasPostData": false,
+    "postData": null,
+    "initiator": {
+      "type": "parser",
+      "url": "hxxps://rk[.]dongybt[.]com/step_code/",
+      "lineNumber": 56,
+      "columnNumber": 630
+    },
+    "frameId": "2777D294D332A95733EC9F8D7DC244C7",
+    "loaderId": "EB803608E4C1FA9634F981DF95B75761",
+    "timestamp": 5483.540112,
+    "wallTime": 1776429633.41213,
+    "status": 200,
+    "statusText": "",
+    "mimeType": "image/png",
+    "protocol": "h2",
+    "remoteIPAddress": "127.0.0.1",
+    "remotePort": 7890,
+    "responseHeaders": {
+      "strict-transport-security": "max-age=31536000",
+      "cache-control": "max-age=2592000",
+      "etag": "\"623041b8-230\"",
+      "expires": "Sun, 17 May 2026 12:40:33 GMT",
+      "accept-ranges": "bytes",
+      "alt-svc": "quic=\":443\"; h3=\":443\"; h3-29=\":443\"; h3-27=\":443\";h3-25=\":443\"; h3-T050=\":443\"; h3-Q050=\":443\";h3-Q049=\":443\";h3-Q048=\":443\"; h3-Q046=\":443\"; h3-Q043=\":443\"",
+      "content-length": "560",
+      "date": "Fri, 17 Apr 2026 12:40:33 GMT",
+      "content-type": "image/png",
+      "last-modified": "Tue, 15 Mar 2022 07:35:20 GMT",
+      "server": "nginx"
+    },
+    "fromDiskCache": false,
+    "fromServiceWorker": false,
+    "securityDetails": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "dongybt[.]com",
+      "sanList": [
+        "*.dongybt[.]com",
+        "dongybt[.]com"
+      ],
+      "issuer": "R12",
+      "validFrom": 1776146404,
+      "validTo": 1783922403,
+      "signedCertificateTimestampList": [
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "DigiCert 'Wyvern2026h2'",
+          "logId": "C2317E574519A345EE7F38DEB29041EBC7C2215A22BF7FD5B5AD769AD90E52CD",
+          "timestamp": 1776149914493,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022068B58861F94C4766B8A32D70987D530D99A380A6198AA45041C0077D3A6D91C9022039657385E379516BD3DFD773858D4E5BCAAE27BAE3B18CCF8A0DF0BF5E7ED26D"
+        },
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "IPng Networks 'Halloumi2026h2a'",
+          "logId": "26E3646E58692123BC343F4724359B3792CD245A88D815D39333FD9918AB4723",
+          "timestamp": 1776149914545,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022047D9D3AD6C5A4A3560C06548E249E7EFBDCF52CD83AD809291C6501F91E46AA302203273D820B8CAB8144D478424D2CFD0740254F8A9EE3E1208F075190D1A3A53F4"
+        }
+      ],
+      "certificateTransparencyCompliance": "compliant",
+      "serverSignatureAlgorithm": 2052,
+      "encryptedClientHello": false
+    },
+    "finished": true,
+    "encodedDataLength": 906
+  },
+  {
+    "requestId": "3553.34",
+    "sequence": 18,
+    "url": "hxxps://rk[.]dongybt[.]com/step_code/images/1.png",
+    "method": "GET",
+    "resourceType": "Image",
+    "documentURL": "hxxps://rk[.]dongybt[.]com/step_code/",
+    "hasPostData": false,
+    "postData": null,
+    "initiator": {
+      "type": "parser",
+      "url": "hxxps://rk[.]dongybt[.]com/step_code/",
+      "lineNumber": 56,
+      "columnNumber": 844
+    },
+    "frameId": "2777D294D332A95733EC9F8D7DC244C7",
+    "loaderId": "EB803608E4C1FA9634F981DF95B75761",
+    "timestamp": 5483.540206,
+    "wallTime": 1776429633.412216,
+    "status": 200,
+    "statusText": "",
+    "mimeType": "image/png",
+    "protocol": "h2",
+    "remoteIPAddress": "127.0.0.1",
+    "remotePort": 7890,
+    "responseHeaders": {
+      "strict-transport-security": "max-age=31536000",
+      "cache-control": "max-age=2592000",
+      "content-encoding": "gzip",
+      "etag": "W/\"623041b8-70f\"",
+      "expires": "Sun, 17 May 2026 12:40:34 GMT",
+      "alt-svc": "quic=\":443\"; h3=\":443\"; h3-29=\":443\"; h3-27=\":443\";h3-25=\":443\"; h3-T050=\":443\"; h3-Q050=\":443\";h3-Q049=\":443\";h3-Q048=\":443\"; h3-Q046=\":443\"; h3-Q043=\":443\"",
+      "date": "Fri, 17 Apr 2026 12:40:34 GMT",
+      "content-type": "image/png",
+      "last-modified": "Tue, 15 Mar 2022 07:35:20 GMT",
+      "server": "nginx",
+      "vary": "Accept-Encoding"
+    },
+    "fromDiskCache": false,
+    "fromServiceWorker": false,
+    "securityDetails": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "dongybt[.]com",
+      "sanList": [
+        "*.dongybt[.]com",
+        "dongybt[.]com"
+      ],
+      "issuer": "R12",
+      "validFrom": 1776146404,
+      "validTo": 1783922403,
+      "signedCertificateTimestampList": [
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "DigiCert 'Wyvern2026h2'",
+          "logId": "C2317E574519A345EE7F38DEB29041EBC7C2215A22BF7FD5B5AD769AD90E52CD",
+          "timestamp": 1776149914493,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022068B58861F94C4766B8A32D70987D530D99A380A6198AA45041C0077D3A6D91C9022039657385E379516BD3DFD773858D4E5BCAAE27BAE3B18CCF8A0DF0BF5E7ED26D"
+        },
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "IPng Networks 'Halloumi2026h2a'",
+          "logId": "26E3646E58692123BC343F4724359B3792CD245A88D815D39333FD9918AB4723",
+          "timestamp": 1776149914545,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022047D9D3AD6C5A4A3560C06548E249E7EFBDCF52CD83AD809291C6501F91E46AA302203273D820B8CAB8144D478424D2CFD0740254F8A9EE3E1208F075190D1A3A53F4"
+        }
+      ],
+      "certificateTransparencyCompliance": "compliant",
+      "serverSignatureAlgorithm": 2052,
+      "encryptedClientHello": false
+    },
+    "finished": true,
+    "encodedDataLength": 2187
+  },
+  {
+    "requestId": "3553.35",
+    "sequence": 19,
+    "url": "hxxps://rk[.]dongybt[.]com/step_code/images/2.png",
+    "method": "GET",
+    "resourceType": "Image",
+    "documentURL": "hxxps://rk[.]dongybt[.]com/step_code/",
+    "hasPostData": false,
+    "postData": null,
+    "initiator": {
+      "type": "parser",
+      "url": "hxxps://rk[.]dongybt[.]com/step_code/",
+      "lineNumber": 56,
+      "columnNumber": 1698
+    },
+    "frameId": "2777D294D332A95733EC9F8D7DC244C7",
+    "loaderId": "EB803608E4C1FA9634F981DF95B75761",
+    "timestamp": 5483.540274,
+    "wallTime": 1776429633.412284,
+    "status": 200,
+    "statusText": "",
+    "mimeType": "image/png",
+    "protocol": "h2",
+    "remoteIPAddress": "127.0.0.1",
+    "remotePort": 7890,
+    "responseHeaders": {
+      "strict-transport-security": "max-age=31536000",
+      "cache-control": "max-age=2592000",
+      "etag": "\"623041b8-184\"",
+      "expires": "Sun, 17 May 2026 12:40:34 GMT",
+      "accept-ranges": "bytes",
+      "alt-svc": "quic=\":443\"; h3=\":443\"; h3-29=\":443\"; h3-27=\":443\";h3-25=\":443\"; h3-T050=\":443\"; h3-Q050=\":443\";h3-Q049=\":443\";h3-Q048=\":443\"; h3-Q046=\":443\"; h3-Q043=\":443\"",
+      "content-length": "388",
+      "date": "Fri, 17 Apr 2026 12:40:34 GMT",
+      "content-type": "image/png",
+      "last-modified": "Tue, 15 Mar 2022 07:35:20 GMT",
+      "server": "nginx"
+    },
+    "fromDiskCache": false,
+    "fromServiceWorker": false,
+    "securityDetails": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "dongybt[.]com",
+      "sanList": [
+        "*.dongybt[.]com",
+        "dongybt[.]com"
+      ],
+      "issuer": "R12",
+      "validFrom": 1776146404,
+      "validTo": 1783922403,
+      "signedCertificateTimestampList": [
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "DigiCert 'Wyvern2026h2'",
+          "logId": "C2317E574519A345EE7F38DEB29041EBC7C2215A22BF7FD5B5AD769AD90E52CD",
+          "timestamp": 1776149914493,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022068B58861F94C4766B8A32D70987D530D99A380A6198AA45041C0077D3A6D91C9022039657385E379516BD3DFD773858D4E5BCAAE27BAE3B18CCF8A0DF0BF5E7ED26D"
+        },
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "IPng Networks 'Halloumi2026h2a'",
+          "logId": "26E3646E58692123BC343F4724359B3792CD245A88D815D39333FD9918AB4723",
+          "timestamp": 1776149914545,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022047D9D3AD6C5A4A3560C06548E249E7EFBDCF52CD83AD809291C6501F91E46AA302203273D820B8CAB8144D478424D2CFD0740254F8A9EE3E1208F075190D1A3A53F4"
+        }
+      ],
+      "certificateTransparencyCompliance": "compliant",
+      "serverSignatureAlgorithm": 2052,
+      "encryptedClientHello": false
+    },
+    "finished": true,
+    "encodedDataLength": 734
+  },
+  {
+    "requestId": "3553.42",
+    "sequence": 20,
+    "url": "hxxps://rk[.]dongybt[.]com/app/data.php?sv=js&0.9213184651724937",
+    "method": "GET",
+    "resourceType": "Script",
+    "documentURL": "hxxps://rk[.]dongybt[.]com/step_code/",
+    "hasPostData": false,
+    "postData": null,
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "",
+            "scriptId": "6",
+            "url": "hxxps://rk[.]dongybt[.]com/app/data.js",
+            "lineNumber": 0,
+            "columnNumber": 9
+          }
+        ]
+      }
+    },
+    "frameId": "2777D294D332A95733EC9F8D7DC244C7",
+    "loaderId": "EB803608E4C1FA9634F981DF95B75761",
+    "timestamp": 5484.174224,
+    "wallTime": 1776429634.046263,
+    "status": 200,
+    "statusText": "",
+    "mimeType": "text/html",
+    "protocol": "h2",
+    "remoteIPAddress": "127.0.0.1",
+    "remotePort": 7890,
+    "responseHeaders": {
+      "strict-transport-security": "max-age=31536000",
+      "cache-control": "no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
+      "content-encoding": "gzip",
+      "pragma": "no-cache",
+      "expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+      "alt-svc": "quic=\":443\"; h3=\":443\"; h3-29=\":443\"; h3-27=\":443\";h3-25=\":443\"; h3-T050=\":443\"; h3-Q050=\":443\";h3-Q049=\":443\";h3-Q048=\":443\"; h3-Q046=\":443\"; h3-Q043=\":443\"",
+      "date": "Fri, 17 Apr 2026 12:40:34 GMT",
+      "content-type": "text/html; charset=UTF-8",
+      "vary": "Accept-Encoding",
+      "server": "nginx"
+    },
+    "fromDiskCache": false,
+    "fromServiceWorker": false,
+    "securityDetails": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "dongybt[.]com",
+      "sanList": [
+        "*.dongybt[.]com",
+        "dongybt[.]com"
+      ],
+      "issuer": "R12",
+      "validFrom": 1776146404,
+      "validTo": 1783922403,
+      "signedCertificateTimestampList": [
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "DigiCert 'Wyvern2026h2'",
+          "logId": "C2317E574519A345EE7F38DEB29041EBC7C2215A22BF7FD5B5AD769AD90E52CD",
+          "timestamp": 1776149914493,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022068B58861F94C4766B8A32D70987D530D99A380A6198AA45041C0077D3A6D91C9022039657385E379516BD3DFD773858D4E5BCAAE27BAE3B18CCF8A0DF0BF5E7ED26D"
+        },
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "IPng Networks 'Halloumi2026h2a'",
+          "logId": "26E3646E58692123BC343F4724359B3792CD245A88D815D39333FD9918AB4723",
+          "timestamp": 1776149914545,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022047D9D3AD6C5A4A3560C06548E249E7EFBDCF52CD83AD809291C6501F91E46AA302203273D820B8CAB8144D478424D2CFD0740254F8A9EE3E1208F075190D1A3A53F4"
+        }
+      ],
+      "certificateTransparencyCompliance": "compliant",
+      "serverSignatureAlgorithm": 2052,
+      "encryptedClientHello": false
+    },
+    "finished": true,
+    "encodedDataLength": 614,
+    "bodyPath": "resources/020-https_rk[.]dongybt[.]com_app_data.php_sv_js_0.9213184651724937.html"
+  },
+  {
+    "requestId": "3553.44",
+    "sequence": 21,
+    "url": "hxxps://rk[.]dongybt[.]com/app/cess/index.php?id=5",
+    "method": "GET",
+    "resourceType": "Script",
+    "documentURL": "hxxps://rk[.]dongybt[.]com/step_code/",
+    "hasPostData": false,
+    "postData": null,
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "",
+            "scriptId": "6",
+            "url": "hxxps://rk[.]dongybt[.]com/app/data.js",
+            "lineNumber": 0,
+            "columnNumber": 9
+          }
+        ]
+      },
+      "lineNumber": 0,
+      "columnNumber": 106
+    },
+    "frameId": "2777D294D332A95733EC9F8D7DC244C7",
+    "loaderId": "EB803608E4C1FA9634F981DF95B75761",
+    "timestamp": 5484.17447,
+    "wallTime": 1776429634.046493,
+    "status": 200,
+    "statusText": "",
+    "mimeType": "application/javascript",
+    "protocol": "h2",
+    "remoteIPAddress": "127.0.0.1",
+    "remotePort": 7890,
+    "responseHeaders": {
+      "strict-transport-security": "max-age=31536000",
+      "content-encoding": "gzip",
+      "access-control-allow-origin": "*",
+      "alt-svc": "quic=\":443\"; h3=\":443\"; h3-29=\":443\"; h3-27=\":443\";h3-25=\":443\"; h3-T050=\":443\"; h3-Q050=\":443\";h3-Q049=\":443\";h3-Q048=\":443\"; h3-Q046=\":443\"; h3-Q043=\":443\"",
+      "date": "Fri, 17 Apr 2026 12:40:34 GMT",
+      "content-type": "application/javascript;charset=utf-8",
+      "vary": "Accept-Encoding",
+      "server": "nginx"
+    },
+    "fromDiskCache": false,
+    "fromServiceWorker": false,
+    "securityDetails": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "dongybt[.]com",
+      "sanList": [
+        "*.dongybt[.]com",
+        "dongybt[.]com"
+      ],
+      "issuer": "R12",
+      "validFrom": 1776146404,
+      "validTo": 1783922403,
+      "signedCertificateTimestampList": [
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "DigiCert 'Wyvern2026h2'",
+          "logId": "C2317E574519A345EE7F38DEB29041EBC7C2215A22BF7FD5B5AD769AD90E52CD",
+          "timestamp": 1776149914493,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022068B58861F94C4766B8A32D70987D530D99A380A6198AA45041C0077D3A6D91C9022039657385E379516BD3DFD773858D4E5BCAAE27BAE3B18CCF8A0DF0BF5E7ED26D"
+        },
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "IPng Networks 'Halloumi2026h2a'",
+          "logId": "26E3646E58692123BC343F4724359B3792CD245A88D815D39333FD9918AB4723",
+          "timestamp": 1776149914545,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022047D9D3AD6C5A4A3560C06548E249E7EFBDCF52CD83AD809291C6501F91E46AA302203273D820B8CAB8144D478424D2CFD0740254F8A9EE3E1208F075190D1A3A53F4"
+        }
+      ],
+      "certificateTransparencyCompliance": "compliant",
+      "serverSignatureAlgorithm": 2052,
+      "encryptedClientHello": false
+    },
+    "finished": true,
+    "encodedDataLength": 655,
+    "bodyPath": "resources/021-https_rk[.]dongybt[.]com_app_cess_index.php_id_5.js"
+  },
+  {
+    "requestId": "3553.46",
+    "sequence": 22,
+    "url": "hxxps://rk[.]dongybt[.]com/app/cess/index.php?id=5&ac=sv&rf=https%3A%2F%2Frk[.]dongybt[.]com%2Fstep_phone%2F&tt=%E8%BA%AB%E4%BB%BD%E9%AA%8C%E8%AF%81&hr=https%3A%2F%2Frk[.]dongybt[.]com%2Fstep_code%2F&sc=1050-1680&rn=0.268627900033496",
+    "method": "GET",
+    "resourceType": "Image",
+    "documentURL": "hxxps://rk[.]dongybt[.]com/step_code/",
+    "hasPostData": false,
+    "postData": null,
+    "initiator": {
+      "type": "parser",
+      "url": "hxxps://rk[.]dongybt[.]com/step_code/",
+      "lineNumber": 17,
+      "columnNumber": 38
+    },
+    "frameId": "2777D294D332A95733EC9F8D7DC244C7",
+    "loaderId": "EB803608E4C1FA9634F981DF95B75761",
+    "timestamp": 5484.657988,
+    "wallTime": 1776429634.53001
+  }
+]

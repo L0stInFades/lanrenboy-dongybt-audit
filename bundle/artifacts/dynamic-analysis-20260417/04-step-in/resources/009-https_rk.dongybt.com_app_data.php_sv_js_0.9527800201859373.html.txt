@@ -1,0 +1,8 @@
+var conf = {
+    "tongji": "indexa.html",
+    "denyReady": "1270",
+    "location": "file",
+    "viewTimes": "1",
+    "readyJump": "https://docs.qq.com/"
+};
+document.write("<div style=\"display:none;\">indexa.html<\/div>");

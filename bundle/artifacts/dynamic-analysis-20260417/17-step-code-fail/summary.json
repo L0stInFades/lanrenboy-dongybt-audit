@@ -1,0 +1,9 @@
+{
+  "scenario": "17-step-code-fail",
+  "url": "hxxps://rk[.]dongybt[.]com/step_code_fail/",
+  "finalLocation": "hxxps://rk[.]dongybt[.]com/step_code_fail/",
+  "title": "验证码错误",
+  "readyState": "complete",
+  "actionResults": [],
+  "snapshotError": null
+}

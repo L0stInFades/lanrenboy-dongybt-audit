@@ -1,0 +1,28 @@
+[
+  {
+    "index": 0,
+    "action": "hxxps://rk[.]dongybt[.]com/step_load/",
+    "method": "get",
+    "id": "loading",
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "text",
+        "name": "chart",
+        "id": null,
+        "value": null,
+        "placeholder": null,
+        "readOnly": false
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "name": "percent",
+        "id": null,
+        "value": null,
+        "placeholder": null,
+        "readOnly": false
+      }
+    ]
+  }
+]

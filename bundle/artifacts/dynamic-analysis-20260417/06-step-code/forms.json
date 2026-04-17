@@ -1,0 +1,37 @@
+[
+  {
+    "index": 0,
+    "action": "hxxps://rk[.]dongybt[.]com/step_code/",
+    "method": "post",
+    "id": "form1",
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "text",
+        "name": "0",
+        "id": "code",
+        "value": null,
+        "placeholder": "请输入验证码",
+        "readOnly": true
+      },
+      {
+        "tag": "input",
+        "type": "button",
+        "name": "button",
+        "id": "btn",
+        "value": "重新发送(117)",
+        "placeholder": null,
+        "readOnly": false
+      },
+      {
+        "tag": "input",
+        "type": "button",
+        "name": null,
+        "id": null,
+        "value": "确定提交验证",
+        "placeholder": null,
+        "readOnly": false
+      }
+    ]
+  }
+]

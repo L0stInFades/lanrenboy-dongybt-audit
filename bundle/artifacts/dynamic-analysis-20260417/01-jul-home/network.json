@@ -1,0 +1,231 @@
+[
+  {
+    "requestId": "478CA2D42E7DC10AE99ABB7FC975DEED",
+    "sequence": 1,
+    "url": "hxxps://jul[.]lanrenboy[.]com/",
+    "method": "GET",
+    "resourceType": "Document",
+    "documentURL": "hxxps://jul[.]lanrenboy[.]com/",
+    "hasPostData": false,
+    "postData": null,
+    "initiator": {
+      "type": "other"
+    },
+    "frameId": "3DEDE901F1F51FA66430E1F60B07CA05",
+    "loaderId": "478CA2D42E7DC10AE99ABB7FC975DEED",
+    "timestamp": 5434.292333,
+    "wallTime": 1776429584.164514,
+    "status": 200,
+    "statusText": "",
+    "mimeType": "text/html",
+    "protocol": "h2",
+    "remoteIPAddress": "127.0.0.1",
+    "remotePort": 7890,
+    "responseHeaders": {
+      "alt-svc": "quic=\":443\"; h3=\":443\"; h3-29=\":443\"; h3-27=\":443\";h3-25=\":443\"; h3-T050=\":443\"; h3-Q050=\":443\";h3-Q049=\":443\";h3-Q048=\":443\"; h3-Q046=\":443\"; h3-Q043=\":443\"",
+      "content-encoding": "gzip",
+      "content-type": "text/html; charset=UTF-8",
+      "date": "Fri, 17 Apr 2026 12:39:45 GMT",
+      "server": "nginx",
+      "strict-transport-security": "max-age=31536000",
+      "vary": "Accept-Encoding"
+    },
+    "fromDiskCache": false,
+    "fromServiceWorker": false,
+    "securityDetails": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "lanrenboy[.]com",
+      "sanList": [
+        "*.lanrenboy[.]com",
+        "lanrenboy[.]com"
+      ],
+      "issuer": "R12",
+      "validFrom": 1776146558,
+      "validTo": 1783922557,
+      "signedCertificateTimestampList": [
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "Geomys 'Tuscolo2026h2'",
+          "logId": "46AF863D3B3EE59FA577DEA8245D36B0D9ED22A223F4617741229452EE95505F",
+          "timestamp": 1776150068530,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3046022100D415D7ECD135E730D86916ADB60DC271827C21ED88A7EF7D119CD468E38C1EB0022100BC5CBA06958744A97D5737ACB7C89931055F41D5DA50D74D97D0840E3E3F37A3"
+        },
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "Sectigo 'Elephant2026h2'",
+          "logId": "AF67883B57B04EDD8FA6D97EF62EA8EB810AC77160F0245E55D60C2FE785873A",
+          "timestamp": 1776150068641,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "304402203C85B7C189392AE0DD2686D8C18418DFBB8B969238727086852BE59BEDAE5EC202204EC4BD84182109AF94F7274DDFD4A40B5CFF5033F573A2682D4EDECC88F5D494"
+        }
+      ],
+      "certificateTransparencyCompliance": "compliant",
+      "serverSignatureAlgorithm": 2052,
+      "encryptedClientHello": false
+    },
+    "finished": true,
+    "encodedDataLength": 484,
+    "bodyPath": "resources/001-https_jul[.]lanrenboy[.]com_.html"
+  },
+  {
+    "requestId": "25B9E3A48C778D6ED7FDBD03411F0F59",
+    "sequence": 2,
+    "url": "hxxps://rk[.]dongybt[.]com/",
+    "method": "GET",
+    "resourceType": "Document",
+    "documentURL": "hxxps://rk[.]dongybt[.]com/",
+    "hasPostData": false,
+    "postData": null,
+    "initiator": {
+      "type": "parser",
+      "url": "hxxps://jul[.]lanrenboy[.]com/",
+      "lineNumber": 8,
+      "columnNumber": 38
+    },
+    "frameId": "9483F8832F749EEE8932C83D6065B69C",
+    "loaderId": "25B9E3A48C778D6ED7FDBD03411F0F59",
+    "timestamp": 5435.654214,
+    "wallTime": 1776429585.526738,
+    "status": 200,
+    "statusText": "",
+    "mimeType": "text/html",
+    "protocol": "h2",
+    "remoteIPAddress": "127.0.0.1",
+    "remotePort": 7890,
+    "responseHeaders": {
+      "alt-svc": "quic=\":443\"; h3=\":443\"; h3-29=\":443\"; h3-27=\":443\";h3-25=\":443\"; h3-T050=\":443\"; h3-Q050=\":443\";h3-Q049=\":443\";h3-Q048=\":443\"; h3-Q046=\":443\"; h3-Q043=\":443\"",
+      "content-encoding": "gzip",
+      "content-type": "text/html;charset=utf-8",
+      "date": "Fri, 17 Apr 2026 12:39:46 GMT",
+      "server": "nginx",
+      "strict-transport-security": "max-age=31536000",
+      "vary": "Accept-Encoding"
+    },
+    "fromDiskCache": false,
+    "fromServiceWorker": false,
+    "securityDetails": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "dongybt[.]com",
+      "sanList": [
+        "*.dongybt[.]com",
+        "dongybt[.]com"
+      ],
+      "issuer": "R12",
+      "validFrom": 1776146404,
+      "validTo": 1783922403,
+      "signedCertificateTimestampList": [
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "DigiCert 'Wyvern2026h2'",
+          "logId": "C2317E574519A345EE7F38DEB29041EBC7C2215A22BF7FD5B5AD769AD90E52CD",
+          "timestamp": 1776149914493,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022068B58861F94C4766B8A32D70987D530D99A380A6198AA45041C0077D3A6D91C9022039657385E379516BD3DFD773858D4E5BCAAE27BAE3B18CCF8A0DF0BF5E7ED26D"
+        },
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "IPng Networks 'Halloumi2026h2a'",
+          "logId": "26E3646E58692123BC343F4724359B3792CD245A88D815D39333FD9918AB4723",
+          "timestamp": 1776149914545,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3044022047D9D3AD6C5A4A3560C06548E249E7EFBDCF52CD83AD809291C6501F91E46AA302203273D820B8CAB8144D478424D2CFD0740254F8A9EE3E1208F075190D1A3A53F4"
+        }
+      ],
+      "certificateTransparencyCompliance": "compliant",
+      "serverSignatureAlgorithm": 2052,
+      "encryptedClientHello": false
+    }
+  },
+  {
+    "requestId": "3240.2",
+    "sequence": 3,
+    "url": "hxxps://jul[.]lanrenboy[.]com/favicon.ico",
+    "method": "GET",
+    "resourceType": "Other",
+    "documentURL": "hxxps://jul[.]lanrenboy[.]com/",
+    "hasPostData": false,
+    "postData": null,
+    "initiator": {
+      "type": "other"
+    },
+    "frameId": "3DEDE901F1F51FA66430E1F60B07CA05",
+    "loaderId": "478CA2D42E7DC10AE99ABB7FC975DEED",
+    "timestamp": 5438.16571,
+    "wallTime": 1776429588.037843,
+    "status": 404,
+    "statusText": "",
+    "mimeType": "text/html",
+    "protocol": "h2",
+    "remoteIPAddress": "127.0.0.1",
+    "remotePort": 7890,
+    "responseHeaders": {
+      "content-length": "479",
+      "date": "Fri, 17 Apr 2026 12:39:48 GMT",
+      "etag": "\"69dde4bb-1df\"",
+      "content-type": "text/html",
+      "server": "nginx"
+    },
+    "fromDiskCache": false,
+    "fromServiceWorker": false,
+    "securityDetails": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "lanrenboy[.]com",
+      "sanList": [
+        "*.lanrenboy[.]com",
+        "lanrenboy[.]com"
+      ],
+      "issuer": "R12",
+      "validFrom": 1776146558,
+      "validTo": 1783922557,
+      "signedCertificateTimestampList": [
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "Geomys 'Tuscolo2026h2'",
+          "logId": "46AF863D3B3EE59FA577DEA8245D36B0D9ED22A223F4617741229452EE95505F",
+          "timestamp": 1776150068530,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "3046022100D415D7ECD135E730D86916ADB60DC271827C21ED88A7EF7D119CD468E38C1EB0022100BC5CBA06958744A97D5737ACB7C89931055F41D5DA50D74D97D0840E3E3F37A3"
+        },
+        {
+          "status": "Verified",
+          "origin": "Embedded in certificate",
+          "logDescription": "Sectigo 'Elephant2026h2'",
+          "logId": "AF67883B57B04EDD8FA6D97EF62EA8EB810AC77160F0245E55D60C2FE785873A",
+          "timestamp": 1776150068641,
+          "hashAlgorithm": "SHA-256",
+          "signatureAlgorithm": "ECDSA",
+          "signatureData": "304402203C85B7C189392AE0DD2686D8C18418DFBB8B969238727086852BE59BEDAE5EC202204EC4BD84182109AF94F7274DDFD4A40B5CFF5033F573A2682D4EDECC88F5D494"
+        }
+      ],
+      "certificateTransparencyCompliance": "compliant",
+      "serverSignatureAlgorithm": 2052,
+      "encryptedClientHello": false
+    },
+    "finished": true,
+    "encodedDataLength": 560,
+    "bodyPath": "resources/003-https_jul[.]lanrenboy[.]com_favicon.ico.html"
+  }
+]

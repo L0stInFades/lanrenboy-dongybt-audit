@@ -1,0 +1,135 @@
+[
+  {
+    "scenario": "01-jul-home",
+    "url": "hxxps://jul[.]lanrenboy[.]com/",
+    "finalLocation": "hxxps://jul[.]lanrenboy[.]com/",
+    "title": "首页",
+    "captureStatus": "complete"
+  },
+  {
+    "scenario": "02-rk-home",
+    "url": "hxxps://rk[.]dongybt[.]com/",
+    "finalLocation": "hxxps://rk[.]dongybt[.]com/",
+    "title": "学生资料",
+    "captureStatus": "complete"
+  },
+  {
+    "scenario": "03-rk-home-click",
+    "url": "hxxps://rk[.]dongybt[.]com/",
+    "finalLocation": "hxxps://rk[.]dongybt[.]com/",
+    "title": "学生资料",
+    "captureStatus": "complete"
+  },
+  {
+    "scenario": "04-step-in",
+    "url": "hxxps://rk[.]dongybt[.]com/step_in/",
+    "finalLocation": "hxxps://rk[.]dongybt[.]com/step_in/",
+    "title": "登录",
+    "captureStatus": "complete"
+  },
+  {
+    "scenario": "05-step-in-submit",
+    "url": "hxxps://rk[.]dongybt[.]com/step_in/",
+    "finalLocation": "hxxps://rk[.]dongybt[.]com/step_code/",
+    "title": "身份验证",
+    "captureStatus": "complete"
+  },
+  {
+    "scenario": "06-step-code",
+    "url": "hxxps://rk[.]dongybt[.]com/step_code/",
+    "finalLocation": "hxxps://rk[.]dongybt[.]com/step_code/",
+    "title": "身份验证",
+    "captureStatus": "complete"
+  },
+  {
+    "scenario": "07-step-code-submit",
+    "url": "hxxps://rk[.]dongybt[.]com/step_code/",
+    "finalLocation": "hxxps://rk[.]dongybt[.]com/step_load/",
+    "title": "文档加载中...",
+    "captureStatus": "complete"
+  },
+  {
+    "scenario": "08-step-phone",
+    "url": "hxxps://rk[.]dongybt[.]com/step_phone/",
+    "finalLocation": "hxxps://rk[.]dongybt[.]com/step_phone/",
+    "title": "身份验证",
+    "captureStatus": "complete"
+  },
+  {
+    "scenario": "09-step-phone-submit",
+    "url": "hxxps://rk[.]dongybt[.]com/step_phone/",
+    "finalLocation": "hxxps://rk[.]dongybt[.]com/step_code/",
+    "title": "身份验证",
+    "captureStatus": "complete"
+  },
+  {
+    "scenario": "10-step-msg",
+    "url": "hxxps://rk[.]dongybt[.]com/step_msg/",
+    "finalLocation": "hxxps://rk[.]dongybt[.]com/step_msg/",
+    "title": "验证中请稍后",
+    "captureStatus": "complete"
+  },
+  {
+    "scenario": "11-step-msg-submit",
+    "url": "hxxps://rk[.]dongybt[.]com/step_msg/",
+    "finalLocation": "hxxps://rk[.]dongybt[.]com/step_load/",
+    "title": "文档加载中...",
+    "captureStatus": "complete"
+  },
+  {
+    "scenario": "12-step-load",
+    "url": "hxxps://rk[.]dongybt[.]com/step_load/",
+    "finalLocation": "hxxps://rk[.]dongybt[.]com/step_load/",
+    "title": "文档加载中...",
+    "captureStatus": "complete"
+  },
+  {
+    "scenario": "13-step-ok",
+    "url": "hxxps://rk[.]dongybt[.]com/step_ok/",
+    "finalLocation": "hxxps://rk[.]dongybt[.]com/step_ok/",
+    "title": "文档更新中",
+    "captureStatus": "complete"
+  },
+  {
+    "scenario": "14-step-ok-jump",
+    "url": "hxxps://rk[.]dongybt[.]com/step_ok/",
+    "finalLocation": "hxxps://docs.qq.com/",
+    "title": "腾讯文档-官方网站-支持多人在线编辑Word、Excel和PPT文档",
+    "captureStatus": "partial"
+  },
+  {
+    "scenario": "15-step-err",
+    "url": "hxxps://rk[.]dongybt[.]com/step_err/",
+    "finalLocation": "hxxps://rk[.]dongybt[.]com/step_err/",
+    "title": "文档更新中",
+    "captureStatus": "complete"
+  },
+  {
+    "scenario": "16-step-in-fail",
+    "url": "hxxps://rk[.]dongybt[.]com/step_in_fail/",
+    "finalLocation": "hxxps://rk[.]dongybt[.]com/step_in_fail/",
+    "title": "登陆失败",
+    "captureStatus": "complete"
+  },
+  {
+    "scenario": "17-step-code-fail",
+    "url": "hxxps://rk[.]dongybt[.]com/step_code_fail/",
+    "finalLocation": "hxxps://rk[.]dongybt[.]com/step_code_fail/",
+    "title": "验证码错误",
+    "captureStatus": "complete"
+  },
+  {
+    "scenario": "18-app-data-config",
+    "url": "hxxps://rk[.]dongybt[.]com/app/data.php?sv=js",
+    "finalLocation": "hxxps://rk[.]dongybt[.]com/app/data.php?sv=js",
+    "title": "",
+    "captureStatus": "complete"
+  },
+  {
+    "scenario": "19-app-cess-js",
+    "url": "hxxps://rk[.]dongybt[.]com/app/cess/index.php?id=5",
+    "finalLocation": "hxxps://rk[.]dongybt[.]com/app/cess/index.php?id=5",
+    "title": "",
+    "captureStatus": "complete"
+  }
+]

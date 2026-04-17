@@ -1,0 +1,9 @@
+{
+  "scenario": "16-step-in-fail",
+  "url": "hxxps://rk[.]dongybt[.]com/step_in_fail/",
+  "finalLocation": "hxxps://rk[.]dongybt[.]com/step_in_fail/",
+  "title": "登陆失败",
+  "readyState": "complete",
+  "actionResults": [],
+  "snapshotError": null
+}

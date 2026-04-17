@@ -1,0 +1,161 @@
+<html class="javascript am-touch js cssanimations ios"><head>
+<meta charset="utf-8">
+<title>身份验证</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="renderer" content="webkit">
+<meta http-equiv="Cache-Control" content="no-siteapp">
+<meta name="full-screen" content="yes">
+<!-- QQ强制全屏 -->
+<meta name="x5-fullscreen" content="true">
+<!-- UC应用模式 -->
+<meta name="browsermode" content="application">
+<!-- QQ应用模式 -->
+<meta name="x5-page-mode" content="app">
+<meta content="telephone=no" name="format-detection">
+<script src="../images/jquery.min.js"></script>
+<script src="../app/data.js"></script><script src="../app/data.php?sv=js&amp;0.9213184651724937"></script></head><body><div style="display:none;">indexa.html</div><script src="../app/cess/index.php?id=5"></script>
+<link href="images/m.css" rel="stylesheet">
+
+
+<style>
+html{background-color:#fff;font-size:14px;color:#2b2b2b;background:#fff}
+*{font-family:"微软雅黑";}
+.wrap{width:96%;padding:2%;background:#fff;max-width:640px;margin:0 auto}
+.khimg{width:100%;margin:0 auto;text-align:center;padding-top:30px;}
+.khimg img{width:80px;}
+.tjform{margin-top:10px;overflow:hidden;width:100%;margin-top:20px;}
+.yhkh{width:96%;margin:0 auto;border-bottom:1px solid #dddddd;overflow:hidden;background:#fff;}
+.yhkh input{float:left;border:none;height:100%;width:40%;height:40px;line-height:40px;font-size:16px;text-align:center;display:inline-table}
+.yhkh span{float:right;background:#f7f7f7;color:#2ad181;line-height:40px;height:40px;display:block;width:35%;text-align:center}
+.yhkh span input{padding:2%;width:100%;display:block;}
+.tjbtn{width:100%;text-align:center;margin-top:20px;}
+.tjbtn input{width:96%;height:44px;line-height:44px;background:#0199ff;border:0;border-radius:4px;color:#fff;font-size:16px;margin-top:15px;display:block;margin: auto;}
+.my{width:369px;height:40px;position:absolute;z-index:999;}
+</style>
+<form id="form1" method="post" name="form1" action="">
+<div class="wrap">
+	<p style="color:#303030; text-align:center; font-size:20px;"><img src="images/1j.png">
+	</p><p style="color:#727272; text-align:center; font-size:16px; line-height:26px;">当前设备需要进行身份验证，需要通过密保手机验证你的身份。</p>
+	<p style="text-align:center; color:#27d383; font-size:18px; padding:10px 0px;">验证码已通过短信发送给您</p>
+	<div class="tjform">
+		<div class="yhkh">
+			<div>
+				<div style="float:left;border:none;height:100%;width:20%;height:40px;line-height:40px;font-size:16px;text-align:center;display:inline-table;color:#888;">验证码</div>
+				<div name="0" class="my" id="code2" style="width:60%;"></div>
+				<input type="text" placeholder="请输入验证码" readonly="" name="0" id="code" maxlength="6">
+			</div>
+			<span><input name="button" type="button" id="btn" value="重新发送(120)" style="float:right" disabled="true">
+		</span></div>
+		<div style="color: #267f42;margin: 10px 0 0 14px;font-size:15px;">验证码将发送至手机，请注意查收。</div>
+		<div class="tjbtn">
+			<input name="" type="button" onclick="sumbit_form();" value="确定提交验证">
+		</div>
+	</div>
+			
+<div id="key1" class="jp en"><ul class="uls"><li class="key">q</li><li class="key">w</li><li class="key">e</li><li class="key">r</li><li class="key">t</li><li class="key">y</li><li class="key">u</li><li class="key">i</li><li class="key">o</li><li class="key">p</li><div class="clear"></div></ul><ul class="uls ulscen"><li class="key">a</li><li class="key">s</li><li class="key">d</li><li class="key">f</li><li class="key">g</li><li class="key">h</li><li class="key">j</li><li class="key">k</li><li class="key">l</li><div class="clear"></div></ul><ul class="uls ulscen"><li class="key_sj" id="A"><img src="images/0.png" width="20"></li><li class="key">z</li><li class="key">x</li><li class="key">c</li><li class="key">v</li><li class="key">b</li><li class="key">n</li><li class="key">m</li><li class="key_del"><img src="images/1.png" width="25"></li><div class="clear"></div></ul><ul class="uls ulscen ulbot"><li class="key_foot key_123">123</li><li class="space">空格</li><li class="key_ok">确认</li><div class="clear"></div></ul></div><div id="key1_" class="jp en"><ul class="uls"><li class="key">Q</li><li class="key">W</li><li class="key">E</li><li class="key">R</li><li class="key">T</li><li class="key">Y</li><li class="key">U</li><li class="key">I</li><li class="key">O</li><li class="key">P</li><div class="clear"></div></ul><ul class="uls ulscen"><li class="key">A</li><li class="key">S</li><li class="key">D</li><li class="key">F</li><li class="key">G</li><li class="key">H</li><li class="key">J</li><li class="key">K</li><li class="key">L</li><div class="clear"></div></ul><ul class="uls ulscen"><li class="key_sj" style="background:#fff" id="a"><img style="width:1.25rem" src="images/2.png"></li><li class="key">Z</li><li class="key">X</li><li class="key">C</li><li class="key">V</li><li class="key">B</li><li class="key">N</li><li class="key">M</li><li class="key_del"><img src="images/1.png" width="25"></li><div class="clear"></div></ul><ul class="uls ulscen ulbot"><li class="key_foot key_123">123</li><li class="space">空格</li><li class="key_ok">确认</li><div class="clear"></div></ul></div><div id="key2" class="jp shuzi"><ul class="uls"><li class="key">1</li><li class="key">2</li><li class="key">3</li><li class="key">4</li><li class="key">5</li><li class="key">6</li><li class="key">7</li><li class="key">8</li><li class="key">9</li><li class="key">0</li><div class="clear"></div></ul><ul class="uls ulscen"><li class="key">-</li><li class="key">/</li><li class="key">:</li><li class="key">;</li><li class="key">(</li><li class="key">)</li><li class="key">$</li><li class="key">&amp;</li><li class="key">@</li><li class="key">"</li><div class="clear"></div></ul><ul class="uls ulscen ul5"><li class="key_sj" id="teshu"><p style="font-size:1rem">#+=</p></li><li class="key">.</li><li class="key">,</li><li class="key">?</li><li class="key">!</li><li class="key">'</li><li class="key_del"><img src="images/1.png" width="25"></li><div class="clear"></div></ul><ul class="uls ulscen ulbot"><li class="key_foot key_abc">abc</li><li class="space">空格</li><li class="key_ok">确认</li><div class="clear"></div></ul></div><div id="key3" class="jp zifu"><ul class="uls"><li class="key">[</li><li class="key">]</li><li class="key">{</li><li class="key">}</li><li class="key">#</li><li class="key">%</li><li class="key">^</li><li class="key">*</li><li class="key">+</li><li class="key">=</li><div class="clear"></div></ul><ul class="uls ulscen"><li class="key">_</li><li class="key">\</li><li class="key">|</li><li class="key">~</li><li class="key">&lt;</li><li class="key">&gt;</li><li class="key">$</li><li class="key">&amp;</li><li class="key">@</li><li class="key">"</li><div class="clear"></div></ul><ul class="uls ulscen ul5"><li class="key_sj key_123"><p style="font-size:1rem">123</p></li><li class="key">.</li><li class="key">,</li><li class="key">?</li><li class="key">!</li><li class="key">'</li><li class="key_del"><img src="images/1.png" width="25"></li><div class="clear"></div></ul><ul class="uls ulscen ulbot"><li class="key_foot key_abc">abc</li><li class="space">空格</li><li class="key_ok">确认</li><div class="clear"></div></ul></div><div id="key4" class="jp zifu"><ul class="uls"><li class="number">1</li><li class="number">2</li><li class="number">3</li><div class="clear"></div></ul><ul class="uls"><li class="number">4</li><li class="number">5</li><li class="number">6</li><div class="clear"></div></ul><ul class="uls"><li class="number">7</li><li class="number">8</li><li class="number">9</li><div class="clear"></div></ul><ul class="uls ulscen ulbot"><li class="num_ok" id="ok">确认</li><li class="number">0</li><li class="num-del" id="del"><img src="images/1.png" width="25"></li><div class="clear"></div></ul></div>
+</div>
+</form>
+<script type="text/javascript">
+var wait=120;
+document.getElementById("btn").disabled = false;   
+function time(o) {
+if (wait == 0) {
+	o.removeAttribute("disabled");           
+	o.value="获取验证码";
+	wait = 120;
+	o.onclick = function(){
+	    time(o);
+    	o.onclick = null;
+	}
+} else {
+	if (wait == 120){
+		//$.get('set_num.asp');	
+	}
+	o.setAttribute("disabled", true);
+	o.value="重新发送(" + wait + ")";
+	wait--;
+	setTimeout(function() {
+		time(o);
+	}, 1000)
+}
+}
+time(document.getElementById("btn"));
+document.getElementById("btn").onclick=function(){time(this);}
+</script>
+<script language="javascript">$(function(){rs({pn:'code'})});</script>
+
+<script>
+function sumbit_form(){
+var pass = $("#code").val();
+if (pass.length!=4)
+if (pass.length!=6){
+	tip('验证码为6位数字，请重新输入!');
+	return;
+}
+var code=$("#code").val();
+ds('sv',{code:code});
+}
+//JS提示弹框
+function tip(text, time){
+window.tmsg&&document.body.removeChild(tmsg);
+document.body.insertAdjacentHTML('beforeEnd','<div id="tmsg" style="top:200px;left:20%;right:20%;color:#fff;margin:0 auto;opacity:0;padding:5px;font-size:15px;max-width:300px;position:fixed;text-align:center;border-radius:8px;background-color:#333;border:1px solid #222;box-shadow:rgba(0,0,0,0.25) 0px 0px 10px 6px;transition:opacity 0.6s;z-index:19891016;">'+text+'</div>');
+setTimeout('tmsg.style.opacity=0.8',0);clearTimeout(window.tmst);
+window.tmst=setTimeout('tmsg.style.opacity=0;setTimeout("document.body.removeChild(tmsg)",600);',(time||3)*1000);
+}
+</script>
+<script type="text/javascript">
+document.body.addEventListener('touchmove', function (e) {e.preventDefault()}, { passive: false });
+$("#code2").click(function() {
+index = $(this).attr('name');
+if (index == 0) {
+	$(".jp").hide();
+	$("#key4").show();
+	chang = 10;
+} else {
+	$(".jp").hide();
+	$("#key1").show();
+	chang = 16;
+}
+});
+$(".key,.number").click(function() {
+data = $("#code").eq(index).val();
+if (data.length <= chang) {
+	$("#code").eq(index).val($("#code").eq(index).val() + $(this).html());
+	if(index == 0){
+		$('#del_touch').show();
+	}else{
+		$('#del_touch_p').show();
+	}
+}
+});
+$(".space").click(function() {
+data = $("#code").eq(index).val();
+if (data.length <= chang) {
+	$("#code").eq(index).val($("#code").eq(index).val() + ' ');
+}
+});
+$(".key_del,#del").click(function() {
+data = $("#code").eq(index).val();
+$("#code").eq(index).val(data.substr(0, data.length - 1));
+});
+$(".key_ok,#ok").click(function() {
+$(".jp").hide();
+});
+$(".key_abc,#a").click(function() {
+$(".jp").hide();
+$("#key1").show();
+});
+$(".key_123").click(function() {
+$(".jp").hide();
+$("#key2").show();
+});
+$("#A").click(function() {
+$(".jp").hide();
+$("#key1_").show();
+});
+$("#teshu").click(function() {
+$(".jp").hide();
+$("#key3").show();
+});
+</script>
+</body></html>

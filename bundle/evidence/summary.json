@@ -1,0 +1,83 @@
+{
+  "observed_at": "2026-04-17",
+  "classification": "multi-stage phishing and credential harvesting operation",
+  "domains": [
+    {
+      "domain": "jul[.]lanrenboy[.]com",
+      "role": "traffic redirector",
+      "resolves_to": "38.175.196.215"
+    },
+    {
+      "domain": "rk[.]dongybt[.]com",
+      "role": "payload host",
+      "resolves_to": "38.175.196.215"
+    }
+  ],
+  "host_infrastructure": {
+    "ip": "38.175.196.215",
+    "org": "AS979 NetLab Global",
+    "geo_label": "Hong Kong"
+  },
+  "research_access": {
+    "proxy_verified": true,
+    "surge_policy": "🇺🇸LAX-DMIT-SS2022",
+    "proxy_exit_ip": "154.17.18.111",
+    "direct_exit_ip": "223.73.114.14"
+  },
+  "stages": [
+    {
+      "path": "/",
+      "host": "jul[.]lanrenboy[.]com",
+      "purpose": "frameset redirect to payload domain"
+    },
+    {
+      "path": "/",
+      "host": "rk[.]dongybt[.]com",
+      "purpose": "bait page posing as student files"
+    },
+    {
+      "path": "/step_in/",
+      "host": "rk[.]dongybt[.]com",
+      "purpose": "QQ credential harvesting",
+      "fields": ["user", "pass"]
+    },
+    {
+      "path": "/step_code/",
+      "host": "rk[.]dongybt[.]com",
+      "purpose": "SMS code harvesting",
+      "fields": ["code"]
+    },
+    {
+      "path": "/step_phone/",
+      "host": "rk[.]dongybt[.]com",
+      "purpose": "phone number harvesting",
+      "fields": ["phone"]
+    },
+    {
+      "path": "/step_msg/",
+      "host": "rk[.]dongybt[.]com",
+      "purpose": "payment password harvesting",
+      "fields": ["a2"]
+    },
+    {
+      "path": "/step_ok/",
+      "host": "rk[.]dongybt[.]com",
+      "purpose": "false success screen and delayed redirect"
+    }
+  ],
+  "backend_protocol": {
+    "collector": "../app/data.php",
+    "analytics": "../app/cess/index.php?id=5",
+    "config_endpoint": "../app/data.php?sv=js",
+    "encoding": "double-base64(JSON)"
+  },
+  "config": {
+    "location": "file",
+    "readyJump": "https://docs.qq.com/"
+  },
+  "notable_artifacts": [
+    "sessionStorage.casename='QQ'",
+    "EcCensus v11",
+    "legacy template comment referencing xu83[.]shop/ak05/WeChat/pay1.asp"
+  ]
+}

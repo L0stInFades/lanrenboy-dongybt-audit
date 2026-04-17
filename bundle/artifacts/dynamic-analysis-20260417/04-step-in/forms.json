@@ -1,0 +1,55 @@
+[
+  {
+    "index": 0,
+    "action": "hxxps://rk[.]dongybt[.]com/step_in/update/index.php",
+    "method": "post",
+    "id": "fro",
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "text",
+        "name": "user",
+        "id": "domainText",
+        "value": null,
+        "placeholder": null,
+        "readOnly": false
+      },
+      {
+        "tag": "input",
+        "type": "hidden",
+        "name": "type",
+        "id": "type",
+        "value": null,
+        "placeholder": null,
+        "readOnly": false
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "name": "username",
+        "id": "u",
+        "value": null,
+        "placeholder": "QQ",
+        "readOnly": false
+      },
+      {
+        "tag": "input",
+        "type": "password",
+        "name": "pass",
+        "id": "p",
+        "value": null,
+        "placeholder": "密码",
+        "readOnly": true
+      },
+      {
+        "tag": "input",
+        "type": "checkbox",
+        "name": "zt",
+        "id": "pP",
+        "value": "on",
+        "placeholder": null,
+        "readOnly": false
+      }
+    ]
+  }
+]

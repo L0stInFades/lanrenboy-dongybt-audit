@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>lanrenboy / dongybt Offline Audit Bundle</title>
+<style>
+body{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#111;color:#eee;margin:0;padding:24px;line-height:1.5}
+a{color:#7dd3fc;text-decoration:none} a:hover{text-decoration:underline}
+code{background:#1f2937;padding:2px 6px;border-radius:4px}
+.box{background:#18181b;border:1px solid #27272a;border-radius:8px;padding:16px;margin:0 0 16px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid #27272a;padding:8px;vertical-align:top;text-align:left}
+th{background:#1f2937}
+</style>
+</head>
+<body>
+<h1>Offline Audit Bundle</h1>
+<div class="box">
+<p>这是离线研究包，不是可运行站点。所有 <code>.html/.js/.css/.php</code> 已重命名为 <code>.txt</code>，避免浏览器直接执行。</p>
+<p>主入口文档：</p>
+<ul>
+<li><a href="bundle/docs/deep-dive.md">docs/deep-dive.md</a></li>
+<li><a href="bundle/docs/dynamic-analysis.md">docs/dynamic-analysis.md</a></li>
+<li><a href="bundle/artifacts/dynamic-analysis-20260417/report.md">artifacts/dynamic-analysis-20260417/report.md</a></li>
+<li><a href="bundle/artifacts/dynamic-analysis-20260417/report.json">artifacts/dynamic-analysis-20260417/report.json</a></li>
+</ul>
+</div>
+<div class="box">
+<h2>Scenarios</h2>
+<table>
+<tr><th>Scenario</th><th>Title</th><th>Final Location</th><th>Requests</th><th>Files</th></tr>
+<tr>
+<td><code>01-jul-home</code></td>
+<td>首页</td>
+<td><code>hxxps://jul[.]lanrenboy[.]com/</code></td>
+<td>3</td>
+<td>
+<a href="bundle/artifacts/dynamic-analysis-20260417/01-jul-home/dom.html.txt">dom</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/01-jul-home/network.json">network</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/01-jul-home/scripts.json">scripts</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/01-jul-home/forms.json">forms</a>
+</td>
+</tr>
+<tr>
+<td><code>02-rk-home</code></td>
+<td>学生资料</td>
+<td><code>hxxps://rk[.]dongybt[.]com/</code></td>
+<td>5</td>
+<td>
+<a href="bundle/artifacts/dynamic-analysis-20260417/02-rk-home/dom.html.txt">dom</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/02-rk-home/network.json">network</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/02-rk-home/scripts.json">scripts</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/02-rk-home/forms.json">forms</a>
+</td>
+</tr>
+<tr>
+<td><code>03-rk-home-click</code></td>
+<td>学生资料</td>
+<td><code>hxxps://rk[.]dongybt[.]com/</code></td>
+<td>4</td>
+<td>
+<a href="bundle/artifacts/dynamic-analysis-20260417/03-rk-home-click/dom.html.txt">dom</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/03-rk-home-click/network.json">network</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/03-rk-home-click/scripts.json">scripts</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/03-rk-home-click/forms.json">forms</a>
+</td>
+</tr>
+<tr>
+<td><code>04-step-in</code></td>
+<td>登录</td>
+<td><code>hxxps://rk[.]dongybt[.]com/step_in/</code></td>
+<td>12</td>
+<td>
+<a href="bundle/artifacts/dynamic-analysis-20260417/04-step-in/dom.html.txt">dom</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/04-step-in/network.json">network</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/04-step-in/scripts.json">scripts</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/04-step-in/forms.json">forms</a>
+</td>
+</tr>
+<tr>
+<td><code>05-step-in-submit</code></td>
+<td>身份验证</td>
+<td><code>hxxps://rk[.]dongybt[.]com/step_code/</code></td>
+<td>25</td>
+<td>
+<a href="bundle/artifacts/dynamic-analysis-20260417/05-step-in-submit/dom.html.txt">dom</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/05-step-in-submit/network.json">network</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/05-step-in-submit/scripts.json">scripts</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/05-step-in-submit/forms.json">forms</a>
+</td>
+</tr>
+<tr>
+<td><code>06-step-code</code></td>
+<td>身份验证</td>
+<td><code>hxxps://rk[.]dongybt[.]com/step_code/</code></td>
+<td>12</td>
+<td>
+<a href="bundle/artifacts/dynamic-analysis-20260417/06-step-code/dom.html.txt">dom</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/06-step-code/network.json">network</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/06-step-code/scripts.json">scripts</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/06-step-code/forms.json">forms</a>
+</td>
+</tr>
+<tr>
+<td><code>07-step-code-submit</code></td>
+<td>文档加载中...</td>
+<td><code>hxxps://rk[.]dongybt[.]com/step_load/</code></td>
+<td>21</td>
+<td>
+<a href="bundle/artifacts/dynamic-analysis-20260417/07-step-code-submit/dom.html.txt">dom</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/07-step-code-submit/network.json">network</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/07-step-code-submit/scripts.json">scripts</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/07-step-code-submit/forms.json">forms</a>
+</td>
+</tr>
+<tr>
+<td><code>08-step-phone</code></td>
+<td>身份验证</td>
+<td><code>hxxps://rk[.]dongybt[.]com/step_phone/</code></td>
+<td>11</td>
+<td>
+<a href="bundle/artifacts/dynamic-analysis-20260417/08-step-phone/dom.html.txt">dom</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/08-step-phone/network.json">network</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/08-step-phone/scripts.json">scripts</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/08-step-phone/forms.json">forms</a>
+</td>
+</tr>
+<tr>
+<td><code>09-step-phone-submit</code></td>
+<td>身份验证</td>
+<td><code>hxxps://rk[.]dongybt[.]com/step_code/</code></td>
+<td>22</td>
+<td>
+<a href="bundle/artifacts/dynamic-analysis-20260417/09-step-phone-submit/dom.html.txt">dom</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/09-step-phone-submit/network.json">network</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/09-step-phone-submit/scripts.json">scripts</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/09-step-phone-submit/forms.json">forms</a>
+</td>
+</tr>
+<tr>
+<td><code>10-step-msg</code></td>
+<td>验证中请稍后</td>
+<td><code>hxxps://rk[.]dongybt[.]com/step_msg/</code></td>
+<td>11</td>
+<td>
+<a href="bundle/artifacts/dynamic-analysis-20260417/10-step-msg/dom.html.txt">dom</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/10-step-msg/network.json">network</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/10-step-msg/scripts.json">scripts</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/10-step-msg/forms.json">forms</a>
+</td>
+</tr>
+<tr>
+<td><code>11-step-msg-submit</code></td>
+<td>文档加载中...</td>
+<td><code>hxxps://rk[.]dongybt[.]com/step_load/</code></td>
+<td>20</td>
+<td>
+<a href="bundle/artifacts/dynamic-analysis-20260417/11-step-msg-submit/dom.html.txt">dom</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/11-step-msg-submit/network.json">network</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/11-step-msg-submit/scripts.json">scripts</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/11-step-msg-submit/forms.json">forms</a>
+</td>
+</tr>
+<tr>
+<td><code>12-step-load</code></td>
+<td>文档加载中...</td>
+<td><code>hxxps://rk[.]dongybt[.]com/step_load/</code></td>
+<td>10</td>
+<td>
+<a href="bundle/artifacts/dynamic-analysis-20260417/12-step-load/dom.html.txt">dom</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/12-step-load/network.json">network</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/12-step-load/scripts.json">scripts</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/12-step-load/forms.json">forms</a>
+</td>
+</tr>
+<tr>
+<td><code>13-step-ok</code></td>
+<td>文档更新中</td>
+<td><code>hxxps://rk[.]dongybt[.]com/step_ok/</code></td>
+<td>12</td>
+<td>
+<a href="bundle/artifacts/dynamic-analysis-20260417/13-step-ok/dom.html.txt">dom</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/13-step-ok/network.json">network</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/13-step-ok/scripts.json">scripts</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/13-step-ok/forms.json">forms</a>
+</td>
+</tr>
+<tr>
+<td><code>14-step-ok-jump</code></td>
+<td>腾讯文档-官方网站-支持多人在线编辑Word、Excel和PPT文档</td>
+<td><code>hxxps://docs.qq.com/</code></td>
+<td>0</td>
+<td>
+ <a href="bundle/artifacts/dynamic-analysis-20260417/14-step-ok-jump/resources/012-https_docs.qq.com_.html.txt">resource</a>
+</td>
+</tr>
+<tr>
+<td><code>15-step-err</code></td>
+<td>文档更新中</td>
+<td><code>hxxps://rk[.]dongybt[.]com/step_err/</code></td>
+<td>9</td>
+<td>
+<a href="bundle/artifacts/dynamic-analysis-20260417/15-step-err/dom.html.txt">dom</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/15-step-err/network.json">network</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/15-step-err/scripts.json">scripts</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/15-step-err/forms.json">forms</a>
+</td>
+</tr>
+<tr>
+<td><code>16-step-in-fail</code></td>
+<td>登陆失败</td>
+<td><code>hxxps://rk[.]dongybt[.]com/step_in_fail/</code></td>
+<td>9</td>
+<td>
+<a href="bundle/artifacts/dynamic-analysis-20260417/16-step-in-fail/dom.html.txt">dom</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/16-step-in-fail/network.json">network</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/16-step-in-fail/scripts.json">scripts</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/16-step-in-fail/forms.json">forms</a>
+</td>
+</tr>
+<tr>
+<td><code>17-step-code-fail</code></td>
+<td>验证码错误</td>
+<td><code>hxxps://rk[.]dongybt[.]com/step_code_fail/</code></td>
+<td>9</td>
+<td>
+<a href="bundle/artifacts/dynamic-analysis-20260417/17-step-code-fail/dom.html.txt">dom</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/17-step-code-fail/network.json">network</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/17-step-code-fail/scripts.json">scripts</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/17-step-code-fail/forms.json">forms</a>
+</td>
+</tr>
+<tr>
+<td><code>18-app-data-config</code></td>
+<td></td>
+<td><code>hxxps://rk[.]dongybt[.]com/app/data.php?sv=js</code></td>
+<td>1</td>
+<td>
+<a href="bundle/artifacts/dynamic-analysis-20260417/18-app-data-config/dom.html.txt">dom</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/18-app-data-config/network.json">network</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/18-app-data-config/scripts.json">scripts</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/18-app-data-config/forms.json">forms</a>
+</td>
+</tr>
+<tr>
+<td><code>19-app-cess-js</code></td>
+<td></td>
+<td><code>hxxps://rk[.]dongybt[.]com/app/cess/index.php?id=5</code></td>
+<td>1</td>
+<td>
+<a href="bundle/artifacts/dynamic-analysis-20260417/19-app-cess-js/dom.html.txt">dom</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/19-app-cess-js/network.json">network</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/19-app-cess-js/scripts.json">scripts</a> 
+<a href="bundle/artifacts/dynamic-analysis-20260417/19-app-cess-js/forms.json">forms</a>
+</td>
+</tr>
+</table>
+</div>
+</body>
+</html>

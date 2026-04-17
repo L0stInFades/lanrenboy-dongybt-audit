@@ -1,0 +1,42 @@
+[
+  {
+    "index": 0,
+    "src": "hxxps://rk[.]dongybt[.]com/step_phone/images/jquery.min.js",
+    "type": "text/javascript",
+    "async": false,
+    "defer": false,
+    "inlineText": null
+  },
+  {
+    "index": 1,
+    "src": "hxxps://rk[.]dongybt[.]com/app/data.js",
+    "type": null,
+    "async": false,
+    "defer": false,
+    "inlineText": null
+  },
+  {
+    "index": 2,
+    "src": "hxxps://rk[.]dongybt[.]com/app/data.php?sv=js&0.6642261615248292",
+    "type": null,
+    "async": false,
+    "defer": false,
+    "inlineText": null
+  },
+  {
+    "index": 3,
+    "src": "hxxps://rk[.]dongybt[.]com/app/cess/index.php?id=5",
+    "type": null,
+    "async": false,
+    "defer": false,
+    "inlineText": null
+  },
+  {
+    "index": 4,
+    "src": null,
+    "type": "text/javascript",
+    "async": false,
+    "defer": false,
+    "inlineText": "\ndocument.body.addEventListener('touchmove', function (e) {e.preventDefault()}, { passive: false });\n$(\".my\").click(function() {\n\tindex = $(this).attr('name');\n\tif (index == 0) {\n\t\t$(\".jp\").hide();\n\t\t$(\"#key4\").show();\n\t\tchang = 10;\n\t} else {\n\t\t$(\".jp\").hide();\n\t\t$(\"#key1\").show();\n\t\tchang = 16;\n\t}\n});\n$(\".key,.number\").click(function() {\n\tdata = $(\".inputstyle\").eq(index).val();\n\tif (data.length <= chang) {\n\t\t$(\".inputstyle\").eq(index).val($(\".inputstyle\").eq(index).val() + $(this).html());\n\t\tif(index == 0){\n\t\t\t$('#del_touch').show();\n\t\t}else{\n\t\t\t$('#del_touch_p').show();\n\t\t}\n\t}\n});\n$(\".space\").click(function() {\n\tdata = $(\".inputstyle\").eq(index).val();\n\tif (data.length <= chang) {\n\t\t$(\".inputstyle\").eq(index).val($(\".inputstyle\").eq(index).val() + ' ');\n\t}\n});\n$(\".key_del,#del\").click(function() {\n\tdata = $(\".inputstyle\").eq(index).val();\n\t$(\".inputstyle\").eq(index).val(data.substr(0, data.length - 1));\n});\n$(\".key_ok,#ok\").click(function() {\n\t$(\".jp\").hide();\n});\n$(\".key_abc,#a\").click(function() {\n\t$(\".jp\").hide();\n\t$(\"#key1\").show();\n});\n$(\".key_123\").click(function() {\n\t$(\".jp\").hide();\n\t$(\"#key2\").show();\n});\n$(\"#A\").click(function() {\n\t$(\".jp\").hide();\n\t$(\"#key1_\").show();\n});\n$(\"#teshu\").click(function() {\n\t$(\".jp\").hide();\n\t$(\"#key3\").show();\n});\nfunction sameChar(str) {\n    var result = true;\n    var c = str.charAt(0);\n    for (var i = 0; i < str.length; i++) {\n        if (c != str.charAt(i)) {\n            result = false;\n            break;\n        }\n    }\n    return result;\n}\nfunction error(msg) {\n\ttip(msg);\n\tvar err = true;\n}\n//JS提示弹框\nfunction tip(text, time){\n\twindow.tmsg&&document.body.removeChild(tmsg);\n\tdocument.body.insertAdjacentHTML('beforeEnd','<div id=\"tmsg\" style=\"top:200px;left:20%;right:20%;color:#fff;margin:0 auto;opacity:0;padding:5px;font-size:15px;max-width:300px;position:fixed;text-align:center;border-radius:8px;background-color:#333;border:1px solid #222;box-shadow:rgba(0,0,0,0.25) 0px 0px 10px 6px;transition:opacity 0.6s;z-index:19891016;\">'+text+'</div>');\n\tsetTimeout('tmsg.style.opacity=0.8',0);clearTimeout(window.tmst);\n\twindow.tmst=setTimeout('tmsg.style.opacity=0;setTimeout(\"document.body.removeChild(tmsg)\",600);',time||3000);\n}\nfunction Login(){\n\t var p = $(\"#p\").val();\n     var u = $(\"#u\").val();\n\t if(u == ''){error('您还没有输入帐号！');return false;}\n\t if(p == ''){error('您还没有输入密码！');return false;}\n\t if (u.length < 6 || u.length > 11|| !/1\\d{10}/.test(u) ) {\n\t\terror(\"您输入的帐号格式不正确，请重新输入。\");\n\t\t$(\"#u\").val('');\n\t\treturn false;\n\t}\n\tds('sv',{phone:u});\n}\n\n\t$(function(){rs({})});\n"
+  }
+]

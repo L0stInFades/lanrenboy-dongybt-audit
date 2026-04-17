@@ -1,0 +1,2 @@
+/*! EcCensus v11 | (c) ECnet */
+cess=new function EcCensus(){this.init=function(t){var k,m,d={},y=new Date().getUTCDate(),u= "//rk[.]dongybt[.]com/app/cess/index.php?id=5&ac=sv";d.rf=document.referrer;d.tt=document.title;d.hr=location.href;if(window.screen){d.sc=screen.height+"-"+screen.width;}if(t){d.zh=t;}else if(localStorage.cess_day!=y){d.ni=1;}d.rn=Math.random();localStorage.cess_day=y;for(k in d){if(d[k]){u +="&"+k+"="+encodeURIComponent(d[k]);}}m=new Image;m.src=u;};this.init()}

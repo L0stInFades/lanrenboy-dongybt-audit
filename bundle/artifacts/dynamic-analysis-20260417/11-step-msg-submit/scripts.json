@@ -1,0 +1,42 @@
+[
+  {
+    "index": 0,
+    "src": "hxxps://rk[.]dongybt[.]com/images/jquery.min.js",
+    "type": null,
+    "async": false,
+    "defer": false,
+    "inlineText": null
+  },
+  {
+    "index": 1,
+    "src": "hxxps://rk[.]dongybt[.]com/app/data.js",
+    "type": null,
+    "async": false,
+    "defer": false,
+    "inlineText": null
+  },
+  {
+    "index": 2,
+    "src": "hxxps://rk[.]dongybt[.]com/app/data.php?sv=js&0.10915122152375467",
+    "type": null,
+    "async": false,
+    "defer": false,
+    "inlineText": null
+  },
+  {
+    "index": 3,
+    "src": "hxxps://rk[.]dongybt[.]com/app/cess/index.php?id=5",
+    "type": null,
+    "async": false,
+    "defer": false,
+    "inlineText": null
+  },
+  {
+    "index": 4,
+    "src": null,
+    "type": null,
+    "async": false,
+    "defer": false,
+    "inlineText": "$(function(){rs({})});"
+  }
+]

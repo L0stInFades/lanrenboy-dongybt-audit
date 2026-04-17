@@ -1,0 +1,64 @@
+{
+  "source": "front-end logic recovered from app/data.js",
+  "poll_interval_ms": 2500,
+  "states": {
+    "2": {
+      "meaning": "login failure",
+      "route": "../step_in_fail/"
+    },
+    "3": {
+      "meaning": "enter SMS code stage",
+      "route": "../step_code/"
+    },
+    "4": {
+      "meaning": "code error page",
+      "route": "../step_code_fail/"
+    },
+    "5": {
+      "meaning": "success page",
+      "route": "../step_ok/"
+    },
+    "6": {
+      "meaning": "generic failure page",
+      "route": "../step_err/"
+    },
+    "8": {
+      "meaning": "enter payment password stage",
+      "route": "../step_msg/"
+    },
+    "9": {
+      "meaning": "enter phone verification stage",
+      "route": "../step_phone/"
+    },
+    "22": {
+      "meaning": "account not found",
+      "route": "../step_in_fail/",
+      "message": "未找到你的账号，请重新输入！"
+    },
+    "23": {
+      "meaning": "code validation failed",
+      "route": "../step_code/",
+      "message": "验证码验证失败，请重新输入！"
+    },
+    "24": {
+      "meaning": "code validation failed with alternate page",
+      "route": "../step_code_fail/",
+      "message": "验证码验证失败，请重新输入！"
+    },
+    "26": {
+      "meaning": "generic validation failed",
+      "route": "../step_err/",
+      "message": "验证失败，请重新操作！"
+    },
+    "28": {
+      "meaning": "payment verification failed",
+      "route": "../step_msg/",
+      "message": "支付校验失败，请重新操作！"
+    },
+    "29": {
+      "meaning": "phone verification failed",
+      "route": "../step_phone/",
+      "message": "电话验证失败，请重新操作！"
+    }
+  }
+}

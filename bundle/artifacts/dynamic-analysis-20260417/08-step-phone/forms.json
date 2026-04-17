@@ -1,0 +1,37 @@
+[
+  {
+    "index": 0,
+    "action": "hxxps://rk[.]dongybt[.]com/step_phone/update/index.php",
+    "method": "post",
+    "id": "fro",
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "text",
+        "name": "user",
+        "id": "domainText",
+        "value": null,
+        "placeholder": null,
+        "readOnly": false
+      },
+      {
+        "tag": "input",
+        "type": "hidden",
+        "name": "type",
+        "id": "type",
+        "value": null,
+        "placeholder": null,
+        "readOnly": false
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "name": "username",
+        "id": "u",
+        "value": null,
+        "placeholder": "请输入手机号",
+        "readOnly": false
+      }
+    ]
+  }
+]

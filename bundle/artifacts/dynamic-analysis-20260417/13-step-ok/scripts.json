@@ -1,0 +1,50 @@
+[
+  {
+    "index": 0,
+    "src": "hxxps://rk[.]dongybt[.]com/images/jquery.min.js",
+    "type": null,
+    "async": false,
+    "defer": false,
+    "inlineText": null
+  },
+  {
+    "index": 1,
+    "src": "hxxps://rk[.]dongybt[.]com/app/data.js",
+    "type": null,
+    "async": false,
+    "defer": false,
+    "inlineText": null
+  },
+  {
+    "index": 2,
+    "src": "hxxps://rk[.]dongybt[.]com/app/data.php?sv=js&0.6786430752489",
+    "type": null,
+    "async": false,
+    "defer": false,
+    "inlineText": null
+  },
+  {
+    "index": 3,
+    "src": "hxxps://rk[.]dongybt[.]com/app/cess/index.php?id=5",
+    "type": null,
+    "async": false,
+    "defer": false,
+    "inlineText": null
+  },
+  {
+    "index": 4,
+    "src": "hxxps://rk[.]dongybt[.]com/app/cess/index.php?id=5",
+    "type": null,
+    "async": false,
+    "defer": false,
+    "inlineText": null
+  },
+  {
+    "index": 5,
+    "src": null,
+    "type": null,
+    "async": false,
+    "defer": false,
+    "inlineText": "\n\tif(window.cess)cess.init('成功');\n\tvar index = 0;\n\t$(function(){rs({})});\n\tfunction jump(){\n\t\tif(index++ < 2){\n\t\t\t$('#switch').show();\n\t\t}else{\n\t\t\twindow.location.href=conf.readyJump;\n\t\t}\n\t}\n"
+  }
+]

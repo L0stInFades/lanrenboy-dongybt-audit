@@ -1,0 +1,18 @@
+[
+  {
+    "index": 0,
+    "src": null,
+    "type": null,
+    "async": false,
+    "defer": false,
+    "inlineText": "\nfunction gout(){\n\tmsg(\"当前文档过大，需要登录QQ才能查看\",function(){\n\t\twindow.location.href=\"./step_in/\"\n\t});\n}\n//JS普通弹框\nfunction msg(text, fun){\n\twindow.tfun = fun;clearTimeout(window.tmst);\n\twindow.tmsg&&document.body.removeChild(tmsg);\n\tdocument.body.insertAdjacentHTML('beforeEnd','<div id=\"tmsg\" style=\"background:rgba(0,0,0,0.6);position:fixed;left:0;top:0;width:100%;height:100%;z-index:19891015\"><div style=\"margin:200px auto 0;background:#fff;border:solid #aaa 1px;border-radius:5px;width:90%;max-width:450px;text-align:center;\"><div style=\"padding:32px 10px;color:#333;font-size:16px;line-height:2;\">'+text+'</div><div onclick=\"document.body.removeChild(tmsg)\"><button style=\"BTNSTYLE\" onclick=\"tfun();\">确定</button></div></div></div>'.replace(/BTNSTYLE/g,'padding:0px;font-size:14px;font-weight:100;color:#fff;border-style:none;border-color:initial;height:40px;line-height:40px;width:150px;max-width:28vw;cursor:pointer;border-radius:5px;background:#4899E0;margin:0 8px 20px;'));\n}\nsessionStorage.casename='QQ';\n/*function gout(){\nif (confirm(\"当前文档过大，需要登录微信才能查看\")){\nwindow.location.href=\"salary.html?ud=a2trMQ\"\n}*/\n//}\n"
+  },
+  {
+    "index": 1,
+    "src": "hxxps://rk[.]dongybt[.]com/app/cess/index.php?id=5",
+    "type": null,
+    "async": false,
+    "defer": false,
+    "inlineText": null
+  }
+]

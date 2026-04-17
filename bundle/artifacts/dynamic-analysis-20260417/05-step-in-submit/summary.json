@@ -1,0 +1,17 @@
+{
+  "scenario": "05-step-in-submit",
+  "url": "hxxps://rk[.]dongybt[.]com/step_in/",
+  "finalLocation": "hxxps://rk[.]dongybt[.]com/step_code/",
+  "title": "身份验证",
+  "readyState": "complete",
+  "actionResults": [
+    {
+      "label": "submit fake qq credentials",
+      "result": {
+        "user": "1234567",
+        "pass": "test1234"
+      },
+      "exceptionDetails": null
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "scenario": "07-step-code-submit",
+  "url": "hxxps://rk[.]dongybt[.]com/step_code/",
+  "finalLocation": "hxxps://rk[.]dongybt[.]com/step_load/",
+  "title": "文档加载中...",
+  "readyState": "interactive",
+  "actionResults": [
+    {
+      "label": "submit fake sms code",
+      "result": {
+        "code": "123456"
+      },
+      "exceptionDetails": null
+    }
+  ]
+}

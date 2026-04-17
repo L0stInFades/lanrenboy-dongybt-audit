@@ -1,0 +1,16 @@
+{
+  "scenario": "09-step-phone-submit",
+  "url": "hxxps://rk[.]dongybt[.]com/step_phone/",
+  "finalLocation": "hxxps://rk[.]dongybt[.]com/step_code/",
+  "title": "身份验证",
+  "readyState": "interactive",
+  "actionResults": [
+    {
+      "label": "submit fake phone",
+      "result": {
+        "phone": "13800138000"
+      },
+      "exceptionDetails": null
+    }
+  ]
+}

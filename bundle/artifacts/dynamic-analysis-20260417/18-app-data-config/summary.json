@@ -1,0 +1,9 @@
+{
+  "scenario": "18-app-data-config",
+  "url": "hxxps://rk[.]dongybt[.]com/app/data.php?sv=js",
+  "finalLocation": "hxxps://rk[.]dongybt[.]com/app/data.php?sv=js",
+  "title": "",
+  "readyState": "complete",
+  "actionResults": [],
+  "snapshotError": null
+}
